@@ -1,5 +1,5 @@
 # Gruppe WBA
-**W**eltraum **B**etrachter **A**gentur
+**W**eltraum **B**etrachter **A**gentur  
 
 
 Gruppenmitglieder:
