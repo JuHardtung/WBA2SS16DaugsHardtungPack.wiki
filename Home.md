@@ -1,7 +1,7 @@
 # Gruppe WBA
 **W**eltraum **B**etrachter **A**gentur  
 
-Wir blicken über den Horizont!
+Wir blicken über den Horizont! :alien: 
 
 
 Gruppenmitglieder:
