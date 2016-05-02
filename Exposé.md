@@ -1,6 +1,9 @@
 # Exposé WBA
 
-Die Idee ist, ein Shop! 
-(Wie Amazon)
-Man kann Waren kaufen und es gibt Lagerbestände.
-Oder wir machen so ne Bieteseite.
+Es soll ein Shopsystem implementiert werden. Folgende Funktionen sollen geboten werden:
+
+* Waren mit Lagerbestand
+* Auswahl und Warenkorb
+* Einstellen neuer Artikel
+* "Bezahlvorgang"
+* Artikelbewertung
