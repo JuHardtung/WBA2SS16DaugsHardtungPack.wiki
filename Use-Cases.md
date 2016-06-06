@@ -15,5 +15,5 @@ Der User Karl möchte einen Ball kaufen. Dazu wählt er den Artikel Ball aus und
 
 Benutzt werden:
 
-*GET:/addItem
+*  GET:/addItem
  
