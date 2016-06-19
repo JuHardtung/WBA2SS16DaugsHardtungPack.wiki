@@ -3,7 +3,7 @@
 
 ##1
 
-Der Anwender Karl findet die Website und möchte sich dort registrieren. Dazu erstellt er einen neuen Account.
+Der Anwender möchte die Seite nutzen und muss sich registrieren. Dazu erstellt er einen neuen Account.
 
 Benutzt werden:
 
@@ -11,7 +11,15 @@ Benutzt werden:
 
 ##2
 
-Der User Karl möchte einen Ball kaufen. Dazu wählt er den Artikel Ball aus und legt ihn in den Warenkorb.
+Der Anwender möchte einen Ball kaufen. Dazu wählt er den Artikel Ball aus und legt ihn in den Warenkorb.
+
+Benutzt werden:
+
+*  GET:/addItem
+
+##3
+
+Der Anwender möchte sich im Shop umsehen und will deshalb ein Übersicht aller Produkte sehen. 
 
 Benutzt werden:
 
