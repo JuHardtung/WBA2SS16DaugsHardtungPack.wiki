@@ -8,7 +8,3 @@ Gruppenmitglieder:
 * Julian Hardtung
 * Tim Pack
 * Fabian Daugs
-
-
-
-ipcs -m | grep mi1641 | tr ' ' '\n' | grep '^[0-9]*$' >> clean.txt
