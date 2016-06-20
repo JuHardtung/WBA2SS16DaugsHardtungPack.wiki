@@ -23,5 +23,5 @@ Der Anwender möchte sich im Shop umsehen und will deshalb ein Übersicht aller 
 
 Benutzt werden:
 
-*  GET:/article/all
+*  GET:/article
  
