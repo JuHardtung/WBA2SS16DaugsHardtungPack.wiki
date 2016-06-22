@@ -1,9 +1,11 @@
-|             TODO            | wird erledigt von |   Fertig   |
-|-----------------------------|-------------------|------------|
-| add article to cart         |      Fabian       |    Nein    |
-| improve error handling      |      Julian       |    Nein    |
-| article detail site         |        ?          |    Nein    |
-| login/sessions              |        ?          |    Nein    |
-| "checkout"                  |        Tim        |    Nein    |
-| (searchbar)                 |        ?          |    Nein    |
-| (about, services , contact) |        ?          |    Nein    |
+|                TODO              | wird erledigt von |   Fertig   |
+|----------------------------------|-------------------|------------|
+| Artikel zum Warenkorb hinzufügen |      Fabian       |    Nein    |
+| error handling verbessern        |      Julian       |    Nein    |
+| Artikel Detail Seite             |        ?          |    Nein    |
+| login/sessions                   |        ?          |    Nein    |
+| "checkout"                       |        Tim        |    Nein    |
+| Exposé verbessern                |        ?          |    Nein    |
+| Use Cases verbessern             |        ?          |    Nein    |
+| (searchbar)                      |        ?          |    Nein    |
+| (about, services , contact)      |        ?          |    Nein    |
