@@ -15,7 +15,7 @@ Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs gespeichert
 
 
 ```javascript
-RPUSH articles article:id
+RPUSH articles id
 ```
 
 
