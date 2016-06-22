@@ -5,7 +5,7 @@
 
 Jeder Artikel wird in einem eigenen KEY gespeichert. Ein ArtikelKey besteht aus `article:*id*` und enthält _id_, _namen_, _beschreibung_, _preis_ und _lageranzahl_ in JSON-Format.
 
-**Beispiel:**
+
 
 `SET article:*id* {
         "id": *,
@@ -18,7 +18,7 @@ Jeder Artikel wird in einem eigenen KEY gespeichert. Ein ArtikelKey besteht aus 
 
 Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs gespeichert.
 
-**Beispiel:**
+
 
 `RPUSH articles article:id`
 
@@ -28,7 +28,7 @@ Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs gespeichert
 
 Wie auch bei den Artikeln wird  jeder User in einem eigenen KEY gespeichert. Ein UserKey besteht aus `user:id` und enthält _id_, _vorname_, _nachname_, _email_ und _passwort_ im JSON-Format.
 
-**Beispiel**
+
 
 `SET user:id {
         "id": *,
@@ -46,7 +46,7 @@ Wie auch bei den Artikeln wird  jeder User in einem eigenen KEY gespeichert. Ein
 
 Jeder Warenkorb wird abhängig von der User ID gespeichert. Ein CartKey besteht aus `cart:id` und enthält _articleID_ und _quantity_.
 
-**Beispiel**
+
 
 `SET cart:id [
         {
