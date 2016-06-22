@@ -6,21 +6,17 @@
 Jeder Artikel wird in einem eigenen KEY gespeichert. Ein ArtikelKey besteht aus `article:*id*` und enthält _id_, _namen_, _beschreibung_, _preis_ und _lageranzahl_ in JSON-Format.
 
 
-
-`SET article:*id* {
-        "id": *,
-        "name": "*",
-        "beschreibung": "*",
-        "preis": *,
-        "lageranzahl": *
-    }`
+```javascript
+SET article:*id* {"id": *, "name": "*", "beschreibung": "*", "preis": *, "lageranzahl": *}
+```
 ####Artikelliste
 
 Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs gespeichert.
 
 
-
-`RPUSH articles article:id`
+```javascript
+RPUSH articles article:id
+```
 
 
 ##User
@@ -29,34 +25,24 @@ Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs gespeichert
 Wie auch bei den Artikeln wird  jeder User in einem eigenen KEY gespeichert. Ein UserKey besteht aus `user:id` und enthält _id_, _vorname_, _nachname_, _email_ und _passwort_ im JSON-Format.
 
 
-
-`SET user:id {
-        "id": *,
-        "vorname": "*",
-        "nachname": "*",
-        "email": "*",
-        "passwort": "*"
-    }`
+```javascript
+SET user:id {"id": *, "vorname": "*", "nachname": "*", "email": "*", "passwort": "*"}
+```
 
 ####Userliste
 
-`RPUSH users user:id`
+```javascript
+RPUSH users user:id
+```
 
 ## Warenkorb
 
 Jeder Warenkorb wird abhängig von der User ID gespeichert. Ein CartKey besteht aus `cart:id` und enthält _articleID_ und _quantity_.
 
 
-
-`SET cart:id [
-        {
-            "id": *,
-            "quantity": *
-        }, {
-            "id": *,
-            "quantity": *
-        }
-    ]`
+```javascript
+SET cart:id [{ "id": *, "quantity": *}, {"id": *, "quantity": *}]
+```
 
 
 
