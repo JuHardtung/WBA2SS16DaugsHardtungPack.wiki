@@ -4,6 +4,6 @@
 | improve error handling      |      Julian       |    Nein    |
 | article detail site         |        ?          |    Nein    |
 | login/sessions              |        ?          |    Nein    |
-| "checkout"                  |        ?          |    Nein    |
+| "checkout"                  |        Tim        |    Nein    |
 | (searchbar)                 |        ?          |    Nein    |
 | (about, services , contact) |        ?          |    Nein    |
