@@ -4,7 +4,7 @@
 | error handling verbessern        |      Julian       |    Nein    |
 | Artikel Detail Seite             | Timi :heart_eyes:          |    Nein    |
 | login/sessions                   |        ?          |    Nein    |
-| "checkout"                       |        Tim        |    Nein    |
+| "checkout"                       |        Tim        |    :white_check_mark: |
 | Exposé verbessern                |        ?          |    Nein    |
 | Use Cases verbessern             |        ?          |    Nein    |
 | (searchbar)                      |        ?          |    Nein    |
