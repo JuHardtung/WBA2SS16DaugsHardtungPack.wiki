@@ -6,6 +6,8 @@
 | login/sessions                   |        ?          |    Nein    |
 | Registrierung(neuen User anlegen)|        Fabian     |    Nein    |         
 | "checkout"                       |        Tim        |    :white_check_mark: |
+| "add to card" darf bei Artikel-Detailseite nicht zu sehen sein wenn nicht eingeloggt | ? | Nein|
+|Bei Hinzufügen von doppelten Artikeln in Warenkorb --> quantity erhöhen | ? | Nein|
 | Exposé verbessern                |        ?          |    Nein    |
 | Use Cases verbessern             |        ?          |    Nein    |
 | (searchbar)                      |        ?          |    Nein    |
