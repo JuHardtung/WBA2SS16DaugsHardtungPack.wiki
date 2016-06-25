@@ -12,5 +12,6 @@
 |Bei Hinzufügen von doppelten Artikeln in Warenkorb --> quantity erhöhen | ? | Nein|
 | Exposé verbessern                |        ?          |    Nein    |
 | Use Cases verbessern             |        ?          |    Nein    |
+| REST Spezifikationen aktualisieren |     ?           |    Nein    |
 | (searchbar)                      |        ?          |    Nein    |
 | (about, services , contact)      |        ?          |    Nein    |
