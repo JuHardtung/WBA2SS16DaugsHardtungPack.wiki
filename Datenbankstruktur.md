@@ -26,7 +26,17 @@ Wie auch bei den Artikeln wird  jeder User in einem eigenen KEY gespeichert. Ein
 
 
 ```javascript
-SET user:id {"id": *, "vorname": "*", "nachname": "*", "email": "*", "passwort": "*"}
+HMSET user:id name * passwd * mail *
+```
+
+Beispiel eines validen Users:
+
+```javascript
+{
+"name": "Karl",
+"passwd": "sicheresPWD",
+"mail": "karl@test.de"
+}
 ```
 
 ####Userliste
