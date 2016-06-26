@@ -3,7 +3,7 @@
 | Artikel zum Warenkorb hinzufügen |      Julian|    :white_check_mark:|
 | error handling verbessern        |      Julian       |    Nein    |
 | Accounteinstellungen (Pwd ändern)|      Julian       |    :white_check_mark: |
-| Accounteinstellungen (Mail ändern)|     Julian       | Nein |
+| Accounteinstellungen (Mail ändern)|     Julian       | :white_check_mark:|
 | Artikel Detail Seite             | Timi :heart_eyes:          |    :white_check_mark:    |
 | login/sessions                   |        Fabian          |    :white_check_mark:|
 | Registrierung(neuen User anlegen)|        Fabian     |    :white_check_mark:   |         
