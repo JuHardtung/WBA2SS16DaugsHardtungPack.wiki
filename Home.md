@@ -13,9 +13,9 @@ Gruppenmitglieder:
 # Dokumentation zum WBA2 Projekt
 
 * Expose/ Problemszenario
-    * Anforderungen & Usecases
+    * [Anforderungen & Use Cases](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Use-Cases)
 * Dienstgeber
-    * REST Spezifikationen
+    * [REST Spezifikationen](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/REST-Spezifikationen)
 * Dienstnutzer
     * Anwendungslogik
     * Präsentationslogik
