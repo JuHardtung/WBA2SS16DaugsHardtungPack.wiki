@@ -10,6 +10,7 @@
 | "checkout"                       |        Tim        |    :white_check_mark: |
 | "add to card" darf bei Artikel-Detailseite nicht zu sehen sein wenn nicht eingeloggt | ? | :white_check_mark:|
 |Bei Hinzufügen von doppelten Artikeln in Warenkorb --> quantity erhöhen | ? | Nein|
+| (Beim Ändern von Mail+Pwd aktuelles Pwd angeben) | ? |    Nein    |
 | Exposé verbessern                |        ?          |    Nein    |
 | Use Cases verbessern             |        ?          |    Nein    |
 | REST Spezifikationen aktualisieren |     ?           |    Nein    |
