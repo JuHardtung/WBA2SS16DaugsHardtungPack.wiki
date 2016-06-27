@@ -3,26 +3,30 @@
 ##Artikel
 ####Einzelner Artikel
 
-Jeder Artikel wird in einem eigenen KEY gespeichert. Ein ArtikelKey besteht aus `article:*id*` und enthält _id_, _namen_, _beschreibung_, _preis_ und _lageranzahl_ in JSON-Format.
+Jeder Artikel wird in einem eigenen KEY gespeichert. Ein ArtikelKey besteht aus `article:*id*` und enthält _id_, _name_, _descr_, _price_ und _storage_ in JSON-Format.
 
 
 ```javascript
-SET article:*id* {"id": *, "name": "*", "beschreibung": "*", "preis": *, "lageranzahl": *}
+SET article:*id* {"id": *, "name": "*", "descr": "*", price": *, "storage": *}
 ```
 ####Artikelliste
 
-Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs gespeichert.
+Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs und ihre passenden Artikelnamen gespeichert.
+So kann eine einfache Zuordnung zwischen ID und ArtikelNamen erreicht werden.
 
 
 ```javascript
 RPUSH articles id
 ```
 
+####Nächte Artikel Id
+
+Zudem wird in einem KEY eine `next_article_id` gespeichert, welche angibt, mit welcher ID der nächste Artikel zugeordnet wird. Diese ID inkrementiert nach dem Erstellen eines neuen Artikels.
 
 ##User
 ####Einzelne User
 
-Wie auch bei den Artikeln wird  jeder User in einem eigenen KEY gespeichert. Ein UserKey besteht aus `user:id` und enthält _id_, _vorname_, _nachname_, _email_ und _passwort_ im JSON-Format.
+Wie auch bei den Artikeln wird  jeder User in einem eigenen KEY gespeichert. Ein UserKey besteht aus `user:id` und enthält _id_, _name_, _mail_ und _passwort_ im JSON-Format.
 
 
 ```javascript
