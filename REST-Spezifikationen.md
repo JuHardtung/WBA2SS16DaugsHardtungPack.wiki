@@ -30,11 +30,11 @@ Returns:
 ```  
 
 ## Artikel hinzufügen
-`POST /article/ HTTP/1.1
+```POST /article/ HTTP/1.1
 Example Post:
 {"id":2,
 "name":"Ball",
 "description":"Er ist rund und toll.!",
 "price":1,
 "storage":169}
-Returns: 200 OK`
+Returns: 200 OK```
