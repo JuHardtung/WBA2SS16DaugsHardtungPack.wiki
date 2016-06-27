@@ -1,7 +1,7 @@
 ## Abgabedokumente ##
 
 **Dienstgeber**
-  * [Ressourcen Spezifikation]()
+  * [REST Spezifikation](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/REST-Spezifikationen)
   * [Begründung]()
   * [Anwendungslogik]()
   * [Nicht umgesetzt]()
