@@ -1,36 +1,36 @@
 #Datenbankstruktur
 
+##User
+####Einzelner User
+
+Jeder User wird in einem Hash gespeichert. Der Aufbau eines Keys für jeden Users besteht aus `user:id` und enthält _name_, _passwd_ und _mail_.
+
+
+```javascript
+HMSET user:id name ** passwd ** mail **
+```
+####Alle User
+
+Dazu gibt es einen Hash `users`. In diesem werden alle UserIDs und ihre passenden Usernamen gespeichert. Der Keys zu einer UserID ist der jeweilige Name des Users. So kann eine einfache Zuordnung zwischen ID und Usernamen erreicht werden.
+
+
+```javascript
+HSET users name id
+```
+
+####Nächste User Id
+
+Vor dem Erstellen eines neuen Users muss überprüft werden, mit welcher ID der anzulegende User gekennzeichnet wird.
+Dazu wird in einem KEY eine `next_user_id` gespeichert. Diese inkrementiert nach jedem Erstellen eines neuen Users.
+
 ##Artikel
 ####Einzelner Artikel
 
-Jeder Artikel wird in einem eigenen KEY gespeichert. Ein ArtikelKey besteht aus `article:*id*` und enthält _id_, _name_, _descr_, _price_ und _storage_ in JSON-Format.
+Jeder Artikel wird in einem eigenen KEY gespeichert. Die Bezeichnung eines Artikel-KEYs hat den gleichen Aufbau wie schon die User, d.h. `article:id`. Ein Artikel besitzt die Informationen zu seinem _name_, _description_, _price_, _storage und seiner _id_. Gespeichert werden die Daten im JSON-Format.
 
 
 ```javascript
-SET article:*id* {"id": *, "name": "*", "descr": "*", price": *, "storage": *}
-```
-####Artikelliste
-
-Dazu gibt es eine Liste `articles`. In dieser werden alle ArtikelIDs und ihre passenden Artikelnamen gespeichert.
-So kann eine einfache Zuordnung zwischen ID und ArtikelNamen erreicht werden.
-
-
-```javascript
-RPUSH articles id
-```
-
-####Nächte Artikel Id
-
-Zudem wird in einem KEY eine `next_article_id` gespeichert, welche angibt, mit welcher ID der nächste Artikel zugeordnet wird. Diese ID inkrementiert nach dem Erstellen eines neuen Artikels.
-
-##User
-####Einzelne User
-
-Wie auch bei den Artikeln wird  jeder User in einem eigenen KEY gespeichert. Ein UserKey besteht aus `user:id` und enthält _id_, _name_, _mail_ und _passwort_ im JSON-Format.
-
-
-```javascript
-HMSET user:id name * passwd * mail *
+SET article:id {"name": "*", "description": "*", "price" "*", "storage": "*", "id": "*"}
 ```
 
 Beispiel eines validen Users:
@@ -43,10 +43,12 @@ Beispiel eines validen Users:
 }
 ```
 
-####Userliste
+####Alle Artikel
+
+Wie schon bei dem User speichern wir alle Artikel in einem Hash. Auch hier ist der Name des Artikels der KEY zu seiner ID
 
 ```javascript
-RPUSH users user:id
+HMSET article:
 ```
 
 ## Warenkorb
