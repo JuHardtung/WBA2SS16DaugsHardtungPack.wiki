@@ -1,10 +1,9 @@
 | Ressource        |Methode| Semantik                                                     | content-type (req)  | content-type(res)|
 |------------------|-------|--------------------------------------------------------------|---------------------|------------------|
 | /article         | GET   | Alle Artikel anzeigen                                         | text/plain         | application/JSON |
-| /article/{id}    | GET   | Artikel anhand ID anzeigen                                    | text/plain         | application/JSON |
 | /article         | POST  | Neue Artikel einstellen                                       | application/JSON   | text/plain       |
-| /article         | DELETE| Bestimmten Artikel löschen                                    | text/plain         | text/plain       |
-| /article         | PUT   | Artikel updaten                                               | application/JSON   | text/plain       |
+| /article/{id}    | GET   | Artikel anhand ID anzeigen                                    | text/plain         | application/JSON |
+| /article/{id}         | DELETE| Bestimmten Artikel löschen                                    | text/plain         | text/plain       |
 | /user            | GET   | Alle User anzeigen                                            | text/plain         | application/JSON |
 | /user/{id}       | GET   | Einzelner User mit genaueren Informationen anzeigen           | text/plain         | application/JSON |
 | /user            | POST  | Neue User einstellen                                          | application/JSON   | text/plain       |
@@ -14,7 +13,8 @@
 | /cart/{id}       | Patch | Artikel aus dem Warenkorb entfernen                           | text/plain         | text/plain       |
 | /cart/{id}       | DELETE| Warenkorb entfernen                                           | text/plain         | text/plain       |
 
-## Alle Artikel anzeigen
+## Ressource: /article
+### Alle Artikel anzeigen
 ```
 GET /article/ HTTP/1.1    
 Param: - 
@@ -29,12 +29,25 @@ Returns:
 ...]
 ```  
 
-## Artikel hinzufügen
-```POST /article/ HTTP/1.1   
-   Example Post:   
-   {"id":2,   
-   "name":"Ball",   
-   "description":"Er ist rund und toll.!",   
-   "price":1,   
-   "storage":169}   
-   Returns: 200 OK```
+### Artikel hinzufügen
+```
+POST /article/ HTTP/1.1   
+Example Post:   
+{"id":2,   
+"name":"Ball",   
+"description":"Er ist rund und toll.!",   
+"price":1,   
+"storage":169}   
+Returns: 200 OK
+```
+### Artikel löschen
+```
+DELETE /article/ HTTP/1.1   
+Example Post:   
+{"id":2,   
+"name":"Ball",   
+"description":"Er ist rund und toll.!",   
+"price":1,   
+"storage":169}   
+Returns: 200 OK
+```
