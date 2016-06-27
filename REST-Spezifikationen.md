@@ -15,22 +15,22 @@
 | /cart/{id}       | DELETE| Warenkorb entfernen                                           | text/plain         | text/plain       |
 
 ## Alle Artikel anzeigen
-`GET /article/ HTTP/1.1`
-`Param: -`
-`Returns:`
-`[{"id":1,`
-`"name":"Bugatti",`
-`"description":"Es ist der 'neue Bugatti', hinter dem Du herguckst Dein aufgemotzter Ford KA behindert den Verkehrsfluss!",`
-`"price":999999,`
-`"storage":1},`
-`...]`
+`GET /article/ HTTP/1.1
+Param: -
+Returns:
+[{"id":1,
+"name":"Bugatti",
+"description":"Es ist der 'neue Bugatti', hinter dem Du herguckst Dein aufgemotzter Ford KA behindert den Verkehrsfluss!",
+"price":999999,
+"storage":1},
+...]`
 
 ## Artikel hinzufügen
-`POST /article/ HTTP/1.1`
-`Example Post:`
-`{"id":2,`
-`"name":"Ball",`
-`"description":"Er ist rund und toll.!",`
-`"price":1,`
-`"storage":169}`
-`Returns: 200 OK`
+`POST /article/ HTTP/1.1
+Example Post:
+{"id":2,
+"name":"Ball",
+"description":"Er ist rund und toll.!",
+"price":1,
+"storage":169}
+Returns: 200 OK`
