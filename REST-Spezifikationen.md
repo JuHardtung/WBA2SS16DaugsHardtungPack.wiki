@@ -1,7 +1,6 @@
 | Ressource        |Methode| Semantik                                                     | content-type (req)  | content-type(res)|
 |------------------|-------|--------------------------------------------------------------|---------------------|------------------|
 | **Artikel**        || |   | |
-|
 | /article         | GET   | Alle Artikel anzeigen                                         | text/plain         | application/JSON |
 | /article         | POST  | Neue Artikel einstellen                                       | application/JSON   | text/plain       |
 | /article/{id}    | GET   | Artikel anhand ID anzeigen                                    | text/plain         | application/JSON |
