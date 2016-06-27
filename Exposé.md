@@ -2,14 +2,18 @@
 
 ## Problemszenario
 
-Ingo der intermedialer Internetenthousiast möchte gerne Waren im Internet bestellen. Allerdings findet er keinen geeigneten Internetshop. Er würde zudem gerne sehen, wie viele Waren noch auf Lager sind und eine optische Warnung erhalten, wenn bestimmte Waren knapp werden. Als intermedialer Internetenthousiast möchte er außerdem Bewertungen zu seinen gekauften Artikeln verfassen können. 
-Um das Shoppingerlebnis zu verbessern sollte ein übersichtlicher Warenkorb existieren. Von Administratoren sollten täglich neue spannende Artikel hinzugefügt werden. 
+Ingo der intermedialer Internetenthousiast möchte gerne Waren im Internet bestellen. Allerdings hat er keine Zeit in dem weit entfernten Einkaufszentrum einzukaufen. Im Internet sucht er nach einer geeigneten Alternative günstig und schnell seine gewünschten Artikel einzukaufen. Er 
 
 
 Es soll ein Shopsystem implementiert werden. Folgende Funktionen sollen geboten werden:
 
-* Waren mit Lagerbestand
-* Auswahl und Warenkorb
-* Einstellen neuer Artikel
+* Waren mit Bild, Preis, Beschreibung und Lagerbestand
+* (Kategorien von Artikeln)
+* (Suchfunktion für alle Artikel)
+* Warenkorb
 * "Bezahlvorgang"
-* Artikelbewertung
+* Einstellen neuer Artikel durch Admin
+* Versenden von Nachrichten durch Admin an alle
+* Registrierung und Einloggen von Usern
+* Passwort und E-Mail-Adresse sollen änderbar sein
+* Impressum
