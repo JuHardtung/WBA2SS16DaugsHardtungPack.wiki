@@ -2,7 +2,7 @@
 
 ## Problemszenario
 
-Ingo der intermedialer Internetenthousiast möchte gerne Waren im Internet bestellen. Allerdings hat er keine Zeit in dem weit entfernten Einkaufszentrum einzukaufen. Im Internet sucht er nach einer geeigneten Alternative günstig und schnell seine gewünschten Artikel einzukaufen. Er 
+Ingo der intermedialer Internetenthousiast möchte gerne Waren im Internet bestellen. Allerdings hat er keine Zeit in dem weit entfernten Einkaufszentrum einzukaufen. Im Internet sucht er nach einer geeigneten Alternative, günstig und schnell seine gewünschten Artikel einzukaufen. Er achtet darauf, dass immer die neuesten Artikel verfügbar sind und möchte seine Accountdaten unkompliziert ändern können.
 
 
 Es soll ein Shopsystem implementiert werden. Folgende Funktionen sollen geboten werden:
