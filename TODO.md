@@ -9,7 +9,8 @@
 | Registrierung(neuen User anlegen)|        Fabian     |    :white_check_mark:   |         
 | "checkout"                       |        Tim        |    :white_check_mark: |
 | "add to card" darf bei Artikel-Detailseite nicht zu sehen sein wenn nicht eingeloggt | ? | :white_check_mark:|
-|Bei Hinzufügen von doppelten Artikeln in Warenkorb --> quantity erhöhen | ? | Nein|
+| Bei Hinzufügen von doppelten Artikeln in Warenkorb --> quantity erhöhen | ? | Nein|
+| Bei Accountsettings PUT REST konform machen (alle Userdaten übergeben) |
 | (Beim Ändern von Mail+Pwd aktuelles Pwd angeben) | ? |    Nein    |
 | Exposé verbessern                |        ?          |    Nein    |
 | Use Cases verbessern             |        ?          |    Nein    |
