@@ -40,14 +40,22 @@ Example Post:
 "storage":169}   
 Returns: 200 OK
 ```
-### Artikel löschen
+## Ressource: /article/{id}
+### Bestimmten Artikel löschen
 ```
-DELETE /article/ HTTP/1.1   
-Example Post:   
-{"id":2,   
-"name":"Ball",   
-"description":"Er ist rund und toll.!",   
-"price":1,   
-"storage":169}   
+DELETE /article/{id} HTTP/1.1   
+Param: int id
 Returns: 200 OK
+```
+### Bestimmten Artikel anzeigen
+```
+GET /article/{id} HTTP/1.1   
+Param: int id
+Returns: 200 OK
+{
+   "id":1,     
+   "name":"Bugatti",
+   "description":"Es ist der 'neue Bugatti'",
+   "price":999999, 
+   "storage":1}
 ```
