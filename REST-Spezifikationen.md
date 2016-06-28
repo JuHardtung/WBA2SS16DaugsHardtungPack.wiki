@@ -41,7 +41,8 @@ Example Post:
 "name":"Ball",   
 "description":"Er ist rund und toll.!",   
 "price":1,   
-"storage":169}   
+"storage":169
+}   
 Returns: 200 OK
 ```
 ## Ressource: /article/{id}
@@ -61,7 +62,8 @@ Returns: 200 OK
    "name":"Bugatti",
    "description":"Es ist der 'neue Bugatti'",
    "price":999999, 
-   "storage":1}
+   "storage":1
+}
 ```
 ## Ressource: /user
 ### Bestimmten Artikel löschen
@@ -74,6 +76,7 @@ Returns: 200 OK
 
 ### Bestimmten User anzeigen
 
+```
 GET /user/{id} HTTP/1.1   
 Param: int id
 Returns: 200 OK
@@ -81,5 +84,6 @@ Returns: 200 OK
    "id":1,     
    "name":"Karl",
    "passwd":"sicheresPWD",
-   "mail": "karl@test.de"}
+   "mail": "karl@test.de"
+}
 ```
