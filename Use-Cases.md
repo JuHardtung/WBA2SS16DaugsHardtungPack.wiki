@@ -15,6 +15,8 @@
 **Ende:** Benutzer kann sich nun mit dem angelegten Account einloggen  
 
 
+***
+
 ### 2: Artikel aussuchen und zum Warenkorb hinzufügen
 
 **Akteur:** Benutzer  
@@ -34,6 +36,8 @@
 **Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit "Bezahlen"  
 
 
+***
+
 ### 3: Artikel aus Warenkorb löschen + Anzahl ändern
 
 **Akteur:** Benutzer  
@@ -50,3 +54,4 @@
 
 
  
+
