@@ -1,7 +1,7 @@
 # Use Cases
 
 
-###1: Anlegen eines neuen Accounts
+### 1: Anlegen eines neuen Accounts
 
 **Akteur:** Benutzer  
 **Auslöser:** Besucht die Website und möchte Artikel kaufen.  
@@ -15,7 +15,7 @@
 **Ende:** Benutzer kann sich nun mit dem angelegten Account einloggen  
 
 
-###2: Artikel aussuchen und zum Warenkorb hinzufügen
+### 2: Artikel aussuchen und zum Warenkorb hinzufügen
 
 **Akteur:** Benutzer  
 **Auslöser:** Besucht die Website und möchte Artikel kaufen  
@@ -34,7 +34,7 @@
 **Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit "Bezahlen"  
 
 
-##3 Artikel aus Warenkorb löschen + Anzahl ändern
+## 3: Artikel aus Warenkorb löschen + Anzahl ändern
 
 **Akteur:** Benutzer  
 **Auslöser:**  Benutzer ist mit seiner Auswahl im Warenkorb unzufrieden  
