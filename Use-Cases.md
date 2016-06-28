@@ -34,7 +34,7 @@
 **Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit "Bezahlen"  
 
 
-## 3: Artikel aus Warenkorb löschen + Anzahl ändern
+### 3: Artikel aus Warenkorb löschen + Anzahl ändern
 
 **Akteur:** Benutzer  
 **Auslöser:**  Benutzer ist mit seiner Auswahl im Warenkorb unzufrieden  
