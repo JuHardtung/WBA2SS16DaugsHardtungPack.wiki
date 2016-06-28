@@ -65,3 +65,21 @@ Returns: 200 OK
 ```
 ## Ressource: /user
 ### Bestimmten Artikel löschen
+
+```
+DELETE /user/{id} HTTP/1.1   
+Param: int id
+Returns: 200 OK
+```
+
+### Bestimmten User anzeigen
+
+GET /user/{id} HTTP/1.1   
+Param: int id
+Returns: 200 OK
+{
+   "id":1,     
+   "name":"Karl",
+   "passwd":"sicheresPWD",
+   "mail": "karl@test.de"}
+```
