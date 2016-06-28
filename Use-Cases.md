@@ -1,6 +1,3 @@
-# Use Cases
-
-
 ### 1: Anlegen eines neuen Accounts
 
 **Akteur:** Benutzer  
