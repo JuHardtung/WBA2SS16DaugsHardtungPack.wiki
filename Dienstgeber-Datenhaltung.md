@@ -21,8 +21,7 @@ Die Id in dem JSON Dokument wird nicht beim Post übergeben und Stamt auch aus d
 Alle IDs der Artikel werdenaußer dem zur Liste `articles` hinzugefügt. Zwar könnte man auch alle Datensätze nach Keys durchsuchen, die dem Muster `article*` entsprechen, aber gerade im Bezug auf eine Mögliche Implementierung von Produktkategorien, macht ein solches Vorgehen Sinn.
 
 ##Warenkorb
-Expire
-Auch der Warenkorb ist als Hash angelegt. Seine id entschricht der das Users, zu dem er gehört. Die Pradukte werden gespeichert, indem die Id des Produktes als Key fungiert, und die Stückzahl als Wert:
+Auch der Warenkorb ist als Hash angelegt. Seine id entspricht der das Users, zu dem er gehört. Die Pradukte werden gespeichert, indem die Id des Produktes als Key fungiert, und die Stückzahl als Wert:
 
 `HMSET cart:1000 0 14 44 35`
 
