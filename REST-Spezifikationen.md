@@ -1,21 +1,23 @@
-| Ressource        |Methode| Semantik                                                     | content-type (req)  | content-type(res)|
-|------------------|-------|--------------------------------------------------------------|---------------------|------------------|
-| **Artikel**        |
-| /article         | GET   | Alle Artikel anzeigen                                         | text/plain         | application/JSON |
-| /article         | POST  | Neue Artikel einstellen                                       | application/JSON   | text/plain       |
-| /article/{id}    | GET   | Artikel anhand ID anzeigen                                    | text/plain         | application/JSON |
-| /article/{id}         | DELETE| Bestimmten Artikel löschen                                    | text/plain         | text/plain       |
-| **User**|| |   | |
-| /user            | POST | User Login | text/plain         | application/JSON |
-| /user/new            | POST  | Neue User erstellen | application/JSON   | text/plain       |
-| /user/password       | PATCH | Password des Users ändern           | application/JSON         | application/JSON |
-| /user/mail       | PATCH | Email des Users ändern                                       | application/JSON         | text/plain       |
-| **Warenkorb**        || |   | |
-| /cart/{id}       | GET   | Gib den Warenkorb eines Benutzers aus                         | text/plain         | application/JSON |
-| /cart/{id}       | POST  | Artikel dem Warenkorb hinzufügen                              | application/JSON   | application/JSON |
-| /cart/{id}       | Patch | Artikel aus dem Warenkorb entfernen                           | text/plain         | text/plain       |
-| /cart/{id}       | DELETE| Warenkorb entfernen                                           | text/plain         | text/plain       |
-| /cart/{id}/checkout       | GET| Waren im Warenkorb kaufen                                           | text/plain         | text/plain       |
+Ressource           | Methode | Semantik                              | content-type (req) | content-type(res)
+------------------- | ------- | ------------------------------------- | ------------------ | -----------------
+**Artikel**         |         |                                       |                    |
+/article            | GET     | Alle Artikel anzeigen                 | text/plain         | application/JSON
+/article            | POST    | Neue Artikel einstellen               | application/JSON   | application/JSON
+/article/{id}       | GET     | Artikel anhand ID anzeigen            | text/plain         | application/JSON
+/article/{id}       | DELETE  | Bestimmten Artikel löschen            | text/plain         | text/plain
+**User**            |         |                                       |                    |
+/user               | POST    | Überprüfung der Logindaten            | application/JSON   | application/JSON
+/user/new           | POST    | Neue User erstellen                   | application/JSON   | application/JSON
+/user/password      | PATCH   | Password des Users ändern             | application/JSON   | application/JSON
+/user/mail          | PATCH   | Email des Users ändern                | application/JSON   | application/JSON
+**Warenkorb**       |         |                                       |                    |
+/cart/{id}          | GET     | Gib den Warenkorb eines Benutzers aus | text/plain         | application/JSON
+/cart/{id}          | POST    | Artikel dem Warenkorb hinzufügen      | application/JSON   | application/JSON
+/cart/{id}          | Patch   | Artikel aus dem Warenkorb entfernen   | application/JSON   | application/JSON
+/cart/{id}          | DELETE  | Warenkorb entfernen                   | text/plain         | application/JSON
+/cart/{id}/checkout | GET     | Waren im Warenkorb kaufen             | text/plain         | application/JSON
+
+
 
 ## Ressource: /article
 ### Alle Artikel anzeigen
