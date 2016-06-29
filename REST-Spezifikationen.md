@@ -58,15 +58,16 @@ Returns: 200 OK
 ## Bestimmten Artikel löschen
 
 ```
-DELETE /article/{id} HTTP/1.1   
+DELETE /article/:id HTTP/1.1   
 Param: int id
 Returns: 200 OK
+{"msg":"Artikel gelöscht."}
 ```
 
 ## Bestimmten Artikel anzeigen
 
 ```
-GET /article/{id} HTTP/1.1   
+GET /article/:id HTTP/1.1   
 Param: int id
 Returns: 200 OK
 {
@@ -80,47 +81,26 @@ Returns: 200 OK
 
 # Ressource: /user
 
-## Bestimmten Artikel löschen
-
-```
-DELETE /user/{id} HTTP/1.1   
-Param: int id
-Returns: 200 OK
-```
-
-## Bestimmten User anzeigen
-
-```
-GET /user/{id} HTTP/1.1   
-Param: int id
-Returns: 200 OK
-{
-   "id":1,     
-   "name":"Karl",
-   "passwd":"sicheresPWD",
-   "mail": "karl@test.de"
-}
-```
-
 
 # Ressource: /cart/{id}
 
 ## Artikel zum Warenkorb hinzufügen
 
 ```
-POST /cart/0 HTTP/1.1   
+POST /cart/:id HTTP/1.1   
 Example Post:   
 {"id":2,   
 "qty":5
 }   
 Returns: 200 OK
+{"msg":"Item added."}
 ```
 
 
 ## Warenkorb ausgeben
 
 ```
-GET /cart/0 HTTP/1.1    
+GET /cart/:id HTTP/1.1    
 Param: -
 Returns: 200 OK
 [
@@ -135,19 +115,19 @@ Returns: 200 OK
 ## Artikel aus dem Warenkorb löschen
 
 ```
-PATCH /cart/0 HTTP/1.1    
+PATCH /cart/:id HTTP/1.1    
 Param: int itemid  
 Returns: 200 OK
-
+{"msg":"Item deleted"}
 ```
 
 ## Warenkorb löschen
 
 ```
-DELETE /cart/0 HTTP/1.1    
+DELETE /cart/:id HTTP/1.1    
 Param: -
 Returns: 200 OK
-
+{"msg":"Cart deleted"}
 ```
 
 # Ressource: /cart/{id}/checkout
@@ -155,8 +135,9 @@ Returns: 200 OK
 ## Warenkorb kaufen
 
 ```
-GET /cart/0 HTTP/1.1    
+GET /cart/:id/checkout HTTP/1.1    
 Param: -
 Returns: 200 OK
+{"msg":"Checked Out."}
 
 ```
