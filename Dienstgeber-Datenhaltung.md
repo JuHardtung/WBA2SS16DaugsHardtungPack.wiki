@@ -19,3 +19,13 @@ Ein Artikel wird als einfaches Key-Value-Paar gespeichert, wo bei die Id analog 
 Die Id in dem JSON Dokument wird nicht beim Post übergeben und Stamt auch aus dem Zähler um Konflikten vorzubeugen. Sie wird aber trotzdem schon mit gespeichert, da sie bei der Späteren Verarbeitung benötigt wird.
 
 Alle IDs der Artikel werdenaußer dem zur Liste `articles` hinzugefügt. Zwar könnte man auch alle Datensätze nach Keys durchsuchen, die dem Muster `article*` entsprechen, aber gerade im Bezug auf eine Mögliche Implementierung von Produktkategorien, macht ein solches Vorgehen Sinn.
+
+##Warenkorb
+Expire
+Auch der Warenkorb ist als Hash angelegt. Seine id entschricht der das Users, zu dem er gehört. Die Pradukte werden gespeichert, indem die Id des Produktes als Key fungiert, und die Stückzahl als Wert:
+
+`HMSET cart:1000 0 14 44 35`
+
+Wenn man den Warenkorb ausgeben will, wird dei Id des Produkts durch die Informationen ersetzt und die Inforamtion über Anzahl hinzugefügt.
+
+Der Warenkorb wird nach einer Stunde ohne hinzufügen eines Artikels oder Kaufens automatisch gelöscht. Da er theoretisch Artikel enthalten könnte, die garnicht mehr existieren. Diese werden zwar nicht mit ausgegeben, sind aber weiterhin im Hash enthalten, da es zu umständlich wäre alle gelöschten Artikel aus allen Warenkörben zu löschen. Um diesen eigentlich falschen Zustand nicht persistent zu halten, hat der Warekorb eine Expiretime.
