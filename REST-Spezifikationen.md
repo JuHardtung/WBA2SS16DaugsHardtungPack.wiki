@@ -81,6 +81,55 @@ Returns: 200 OK
 
 # Ressource: /user
 
+## User Login /user
+```
+POST /user HTTP/1.1   
+Example Post:   
+{"user":"Klaus",   
+"passwd":"sicherespasswort"
+}   
+Returns: 200 OK
+{"id": id,
+"msg": "Successfully logged in!"
+}
+```
+
+## User Anmeldung /user/new
+```
+POST /user/new HTTP/1.1   
+Example Post:   
+{"user":"Klaus",   
+"passwd":"sicherespasswort",
+"mail":"a@b.de"
+}   
+Returns: 201 OK
+{"code":201, 
+"msg":"Benutzer erfoldgreich erstellt!", 
+"type":"ok"
+}
+```
+
+## Passwort Ändern /user/password
+```
+POST /user/password HTTP/1.1   
+Example Post:   
+{"id":"52",   
+"passwd":"sicherespasswort"
+}   
+Returns: 200 OK
+{"code":200, "msg":"Passwort erfolgreich geändert", "type":"ok"}
+```
+
+## Email Ändern /user/mail
+```
+POST /user/mailHTTP/1.1   
+Example Post:   
+{"id":"52",   
+"mail":"a@b.de"
+}   
+Returns: 200 OK
+{"code":200, "msg":"Email erfolgreich geändert", "type":"ok"}
+```
 
 # Ressource: /cart/{id}
 
