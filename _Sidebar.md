@@ -4,7 +4,7 @@
   * [REST Spezifikation](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/REST-Spezifikationen)
   * [Begründung]()
   * [Anwendungslogik]()
-  * [Datenhaltung]()
+  * [Datenhaltung](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Dienstgeber-Datenhaltung)
   * [Nicht umgesetzt](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Nicht-umgesetzt-(Dienstgeber))
 
 **Dienstnutzer**
