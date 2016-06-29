@@ -18,4 +18,4 @@ Ein Artikel wird als einfaches Key-Value-Paar gespeichert, wo bei die Id analog 
 
 Die Id in dem JSON Dokument wird nicht beim Post übergeben und Stamt auch aus dem Zähler um Konflikten vorzubeugen. Sie wird aber trotzdem schon mit gespeichert, da sie bei der Späteren Verarbeitung benötigt wird.
 
-Alle IDs der Artikel werdenaußer dem zur liste `articles` hinzugefügt. Zwar könnte man auch alle Datensätze nach Keys durchsuchen, die dem Muster `article*` entsprechen, aber gerade im Bezug auf eine Mögliche Implementierung von Produktkategorien, macht ein solches Vorgehen Sinn.
+Alle IDs der Artikel werdenaußer dem zur Liste `articles` hinzugefügt. Zwar könnte man auch alle Datensätze nach Keys durchsuchen, die dem Muster `article*` entsprechen, aber gerade im Bezug auf eine Mögliche Implementierung von Produktkategorien, macht ein solches Vorgehen Sinn.
