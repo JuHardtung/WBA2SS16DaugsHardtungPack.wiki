@@ -1,9 +1,9 @@
 Ressource           | Methode | Semantik                              | content-type (req) | content-type(res)
 ------------------- | ------- | ------------------------------------- | ------------------ | -----------------
 **Artikel**         |         |                                       |                    |
-/article            | GET     | Alle Artikel anzeigen                 | text/plain         | application/JSON
+/article            | GET     | Alle Artikel anzeigen                 | /                  | application/JSON
 /article            | POST    | Neue Artikel einstellen               | application/JSON   | application/JSON
-/article/{id}       | GET     | Artikel anhand ID anzeigen            | text/plain         | application/JSON
+/article/{id}       | GET     | Artikel anhand ID anzeigen            | /                  | application/JSON
 /article/{id}       | DELETE  | Bestimmten Artikel löschen            | text/plain         | text/plain
 **User**            |         |                                       |                    |
 /user               | POST    | Überprüfung der Logindaten            | application/JSON   | application/JSON
@@ -11,11 +11,11 @@ Ressource           | Methode | Semantik                              | content-
 /user/password      | PATCH   | Password des Users ändern             | application/JSON   | application/JSON
 /user/mail          | PATCH   | Email des Users ändern                | application/JSON   | application/JSON
 **Warenkorb**       |         |                                       |                    |
-/cart/{id}          | GET     | Gib den Warenkorb eines Benutzers aus | text/plain         | application/JSON
+/cart/{id}          | GET     | Gib den Warenkorb eines Benutzers aus | /                  | application/JSON
 /cart/{id}          | POST    | Artikel dem Warenkorb hinzufügen      | application/JSON   | application/JSON
 /cart/{id}          | Patch   | Artikel aus dem Warenkorb entfernen   | application/JSON   | application/JSON
 /cart/{id}          | DELETE  | Warenkorb entfernen                   | text/plain         | application/JSON
-/cart/{id}/checkout | GET     | Waren im Warenkorb kaufen             | text/plain         | application/JSON
+/cart/{id}/checkout | GET     | Waren im Warenkorb kaufen             | /                  | application/JSON
 
 # Ressource: /article
 
