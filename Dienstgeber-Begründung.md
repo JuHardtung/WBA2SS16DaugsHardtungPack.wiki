@@ -1,1 +1,1 @@
-#Artikel
+Grundsätzlich haben wir zunächst definiert, welche Ressourcen für einen Webshop überhaupt benötigt werden.
