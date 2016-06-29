@@ -122,7 +122,7 @@ Returns: 200 OK
 ```
 GET /cart/0 HTTP/1.1    
 Param: -
-Returns:  
+Returns: 200 OK
 [
 {"id":1,     
    "name":"VW",
