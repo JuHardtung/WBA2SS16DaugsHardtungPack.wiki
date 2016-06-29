@@ -9,3 +9,13 @@ Außerdem wird in einem weiteren Hash der Username als Key und die Id des Users 
 `HSET users musteruser 1000 `
 
 Das eröffnet die Möglichkeit, die Existenz eines Benutzernamens zu überprüfen, sowie die Informationen des Benutzers über nem Namen abzurufen. Dies ist besonders bei der Überprüfung der Logindaten wichtig.
+
+##Artikel
+
+Ein Artikel wird als einfaches Key-Value-Paar gespeichert, wo bei die Id analog zu User aus einem Zähler Key stammt: `next_article_id`.
+
+`SET article:1000 {"name":"neuer buggati","description":"Es ist der neue Bugatti","price":"15","storage":"15","id":"1000"}`
+
+Die Id in dem JSON Dokument wird nicht beim Post übergeben und Stamt auch aus dem Zähler um Konflikten vorzubeugen. Sie wird aber trotzdem schon mit gespeichert, da sie bei der Späteren Verarbeitung benötigt wird.
+
+Alle IDs der Artikel werdenaußer dem zur liste `articles` hinzugefügt. Zwar könnte man auch alle Datensätze nach Keys durchsuchen, die dem Muster `article*` entsprechen, aber gerade im Bezug auf eine Mögliche Implementierung von Produktkategorien, macht ein solches Vorgehen Sinn.
