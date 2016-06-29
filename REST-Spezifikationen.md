@@ -17,25 +17,30 @@ Ressource           | Methode | Semantik                              | content-
 /cart/{id}          | DELETE  | Warenkorb entfernen                   | text/plain         | application/JSON
 /cart/{id}/checkout | GET     | Waren im Warenkorb kaufen             | text/plain         | application/JSON
 
+# Ressource: /article
 
+## Alle Artikel anzeigen
 
-## Ressource: /article
-### Alle Artikel anzeigen
 ```
 GET /article/ HTTP/1.1    
-Param: - 
+Param: -
 Returns:  
-[ 
-{
-   "id":1,     
+[
+{"id":0,     
    "name":"Bugatti",
    "description":"Es ist der 'neue Bugatti'",
-   "price":999999, 
-   "storage":1}, 
+   "price":999999,
+   "storage":1},
+{"id":1,     
+   "name":"VW",
+   "description":"Das Auto",
+   "price":1,
+   "storage":1000},
 ...]
-```  
+```
 
-### Artikel hinzufügen
+## Artikel hinzufügen
+
 ```
 POST /article/ HTTP/1.1   
 Example Post:   
@@ -47,14 +52,19 @@ Example Post:
 }   
 Returns: 200 OK
 ```
-## Ressource: /article/{id}
-### Bestimmten Artikel löschen
+
+# Ressource: /article/{id}
+
+## Bestimmten Artikel löschen
+
 ```
 DELETE /article/{id} HTTP/1.1   
 Param: int id
 Returns: 200 OK
 ```
-### Bestimmten Artikel anzeigen
+
+## Bestimmten Artikel anzeigen
+
 ```
 GET /article/{id} HTTP/1.1   
 Param: int id
@@ -63,12 +73,14 @@ Returns: 200 OK
    "id":1,     
    "name":"Bugatti",
    "description":"Es ist der 'neue Bugatti'",
-   "price":999999, 
+   "price":999999,
    "storage":1
 }
 ```
-## Ressource: /user
-### Bestimmten Artikel löschen
+
+# Ressource: /user
+
+## Bestimmten Artikel löschen
 
 ```
 DELETE /user/{id} HTTP/1.1   
@@ -76,7 +88,7 @@ Param: int id
 Returns: 200 OK
 ```
 
-### Bestimmten User anzeigen
+## Bestimmten User anzeigen
 
 ```
 GET /user/{id} HTTP/1.1   
@@ -88,4 +100,63 @@ Returns: 200 OK
    "passwd":"sicheresPWD",
    "mail": "karl@test.de"
 }
+```
+
+
+# Ressource: /cart/{id}
+
+## Artikel zum Warenkorb hinzufügen
+
+```
+POST /cart/0 HTTP/1.1   
+Example Post:   
+{"id":2,   
+"qty":5
+}   
+Returns: 200 OK
+```
+
+
+## Warenkorb ausgeben
+
+```
+GET /cart/0 HTTP/1.1    
+Param: -
+Returns:  
+[
+{"id":1,     
+   "name":"VW",
+   "description":"Das Auto",
+   "price":1,
+   "storage":1000},
+...]
+```
+
+## Artikel aus dem Warenkorb löschen
+
+```
+PATCH /cart/0 HTTP/1.1    
+Param: int itemid  
+Returns: 200 OK
+
+```
+
+## Warenkorb löschen
+
+```
+DELETE /cart/0 HTTP/1.1    
+Param: -
+Returns: 200 OK
+
+```
+
+# Ressource: /cart/{id}/checkout
+
+## Warenkorb kaufen
+
+```
+GET /cart/0 HTTP/1.1    
+Param: -
+Returns: 200 OK
+
 ```
