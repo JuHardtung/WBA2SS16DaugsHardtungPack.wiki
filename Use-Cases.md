@@ -51,7 +51,7 @@
 
 ***
 
-### 3: Artikel zum Shop hinzufügen
+### 4: Artikel zum Shop hinzufügen
 
 **Akteur:** Benutzer  
 **Auslöser:**  Benutzer möchte einen Artikel verkaufen  
@@ -59,11 +59,41 @@
 **Ablauf:**
 *  Benutzer ruft die Artikle einstellen Seite auf
 *  Benutzer gibt alle Daten des Artikels an
-    * Benutzer klickt auf speichern
-*  ODER Benutzer klickt auf abbrechen
+    * Benutzer klickt auf "speichern"
+*  ODER Benutzer klickt auf "abbrechen"
 
-**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikel übersicht, als auch unter seiner Kategorie zufinden.   
+**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie zu finden.   
 **Ende:** Benutzer wird automatisch auf die Startseite geleitet
+
+
+***
+
+
+### 5: Artikel aus dem Shop löschen
+
+**Akteur:** Benutzer  
+**Auslöser:**  Benutzer möchte einen Artikel nicht mehr zu Verkauf anbieten
+**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
+**Ablauf:**
+*  Benutzer ruft die Startseite auf
+*  Benutzer sieht den Artikel den er löschen möchte
+    * Benutzer klickt auf "Artikel löschen"
+
+**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie nicht mehr zu finden.   
+**Ende:** Benutzer bleibt auf dieser Seite
+
+### 5: Benutzer löschen
+
+**Akteur:** Benutzer  
+**Auslöser:**  Benutzer möchte einen Benutzeraccount löschen
+**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
+**Ablauf:**
+*  Benutzer ruft die Benutzerverwaltung auf
+*  Benutzer sieht den Benutzer den er löschen möchte
+    * Benutzer klickt auf das Papierkorbsymbol
+
+**Nachbedingung:** Der Benutzer ist in der Benutzer Übersicht nicht mehr aufgelistet und kann sich auch nicht mehr einloggen, da der Account nicht mehr existiert.  
+**Ende:** Benutzer bleibt auf dieser Seite
 
  
 
