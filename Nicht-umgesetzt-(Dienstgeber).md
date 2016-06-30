@@ -1,6 +1,6 @@
-## Sortierung nach Kategorien
+## Artikel aktualisieren
 
-Unser Plan war es, alle Artikel in Kategorien einzuteilen, sodass ein Benutzer schneller bestimmte Artikel finden kann. Ein Platzhalter für die Kategorien ist bereits auf der Shopseite zu sehen. Der Fokus lag allerdings zunächst auf der grundsätzlichen Funktionalität des Systems, weshalb wir die Kategorien noch nicht fertiggestellt haben.
+Artikel können zwar angelegt, deren Daten aber nicht aktualisiert werde. Wenn man die einmal angelegt hat, und die ausverkauft sind, muss man sie löschen und neu einstellen und kann den Lagerbestand nicht wieder erhöhen.
 
 ## Suchfunktion
 
