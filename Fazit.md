@@ -4,4 +4,4 @@ Ein weiteres Problem war es, dass in den Workshops die Funktionen von node.js, e
 
 Allerdings haben wir den Aufwand, unsere Idee zu unserer Zufriedenheit umzusetzen, sehr unterschätzt. Auf die Funktionalität, die wir erreicht haben, sind wir jedoch stolz. Wir haben größtenteils alle von uns geplanten Funktionalitäten umgesetzt und können ein funktionierendes System vorweisen.
 
-Nichts desto trotz haben wir durch die Arbeit an diesem Projekt viele wichtige Konzepte und Techniken zur Entwicklung einer verteilten Anwendung Kennen und Nutzen gelernt. 
+Trotz alledem haben wir durch die Arbeit an diesem Projekt viele wichtige Konzepte und Techniken zur Entwicklung einer verteilten Anwendung kennen und nutzen gelernt. 
