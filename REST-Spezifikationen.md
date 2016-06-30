@@ -1,21 +1,23 @@
-Ressource           | Methode | Semantik                              | content-type (req) | content-type(res)
-------------------- | ------- | ------------------------------------- | ------------------ | -----------------
-**Artikel**         |         |                                       |                    |
-/article            | GET     | Alle Artikel anzeigen (Query: id)     | text/plain         | application/JSON
-/article            | POST    | Neue Artikel einstellen               | application/JSON   | application/JSON
-/article            | DELETE  | Bestimmten Artikel löschen(Query: id) | text/plain         | text/plain
-**User**            |         |                                       |                    |
-/user               | GET     | Userdaten ausgeben (Query: id, name)  | text/plain         | application/JSON
-/user               | POST    | Neue User erstellen                   | application/JSON   | application/JSON
-/user               | DELETE  | User löschen  (Query: id)             | application/JSON   | application/JSON
-/user/password      | PATCH   | Password des Users ändern             | application/JSON   | application/JSON
-/user/mail          | PATCH   | Email des Users ändern                | application/JSON   | application/JSON
-**Warenkorb**       |         |                                       |                    |
-/cart/{id}          | GET     | Gib den Warenkorb eines Benutzers aus | text/plain         | application/JSON
-/cart/{id}          | POST    | Artikel dem Warenkorb hinzufügen      | application/JSON   | application/JSON
-/cart/{id}          | Patch   | Artikel aus dem Warenkorb entfernen   | application/JSON   | application/JSON
-/cart/{id}          | DELETE  | Warenkorb entfernen                   | text/plain         | application/JSON
-/cart/{id}/checkout | GET     | Waren im Warenkorb kaufen             | text/plain         | application/JSON
+Ressource           | Methode | Semantik                                   | content-type (req) | content-type(res)
+------------------- | ------- | ------------------------------------------ | ------------------ | -----------------
+**Artikel**         |         |                                            |                    |
+/article            | GET     | Alle Artikel anzeigen (Query: id,category) | text/plain         | application/JSON
+/article            | POST    | Neue Artikel einstellen                    | application/JSON   | application/JSON
+/article            | DELETE  | Bestimmten Artikel löschen(Query: id)      | text/plain         | text/plain
+**User**            |         |                                            |                    |
+/user               | GET     | Userdaten ausgeben (Query: id, name)       | text/plain         | application/JSON
+/user               | POST    | Neue User erstellen                        | application/JSON   | application/JSON
+/user               | DELETE  | User löschen (Query: id)                   | application/JSON   | application/JSON
+/user/password      | PATCH   | Password des Users ändern                  | application/JSON   | application/JSON
+/user/mail          | PATCH   | Email des Users ändern                     | application/JSON   | application/JSON
+**Warenkorb**       |         |                                            |                    |
+/cart/{id}          | GET     | Gib den Warenkorb eines Benutzers aus      | text/plain         | application/JSON
+/cart/{id}          | POST    | Artikel dem Warenkorb hinzufügen           | application/JSON   | application/JSON
+/cart/{id}          | Patch   | Artikel aus dem Warenkorb entfernen        | application/JSON   | application/JSON
+/cart/{id}          | DELETE  | Warenkorb entfernen                        | text/plain         | application/JSON
+/cart/{id}/checkout | GET     | Waren im Warenkorb kaufen                  | text/plain         | application/JSON
+**Kategorie**       |         |                                            |                    |
+/category           | GET     | Gib alle Kategorien aus                    | text/plain         | application/JSON
 
 # Ressource: /article
 
