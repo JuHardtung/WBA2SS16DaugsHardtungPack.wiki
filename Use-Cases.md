@@ -24,13 +24,13 @@
 
 **Ablauf:**
 *  Benutzer ist auf der Artikelseite  
-*  Benutzer klickt auf "In den Warenkorb" für den gewünschten Artikel
+*  Benutzer klickt auf ``"In den Warenkorb"`` für den gewünschten Artikel
 * ODER Benutzer klickt auf jeweiligen Artikelnamen um zur Detailseite zu gelangen
-    * klickt auf "In den Warenkorb"
-* Benutzer klickt auf "Warenkorb"  
+    * klickt auf ``"In den Warenkorb"``
+* Benutzer klickt auf ``"Warenkorb"``  
 
 **Nachbedingung:** Im Warenkorb des Benutzers befindet sich ein bzw. mehrere Artikel, welche er im Warenkorb aufgelistet sieht  
-**Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit "Bezahlen"  
+**Ende:** Benutzer kehrt mit ``"Weiter einkaufen"`` zur Artikelseite zurück oder kauft den Artikel mit ``"Bezahlen"``  
 
 
 ***
@@ -42,22 +42,22 @@
 **Vorbedingung:** Im Warenkorb befinden sich Artikel  
 **Ablauf:**
 *  Benutzer befinden sich im Warenkorb
-*  Benutzer gibt im Textfeld unter "Anzahl" die gewünschte Anzahl an
+*  Benutzer gibt im Textfeld unter ``"Anzahl"`` die gewünschte Anzahl an
     * Benutzer klickt auf das blaue Aktualisierungssymbol um die Änderung zu bestätigen
 *  ODER Benutzer klickt auf das rote Papierkorbsymbol um den Artikel aus dem Warenkorb zu entfernen
 
 **Nachbedingung:** Im Warenkorb befinden sich die aktualisierten Artikel   
-**Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit "Bezahlen" 
+**Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit ``"Bezahlen"`` 
 
 ***
 
 ### 4: Artikel zum Shop hinzufügen
 
-**Akteur:** Benutzer  
-**Auslöser:**  Benutzer möchte einen Artikel verkaufen  
-**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
+**Akteur:** Admin
+**Auslöser:**  Ein neuer Artikel ist verfügbar  
+**Vorbedingung:** Admin ist mit dem Adminaccount eingeloggt
 **Ablauf:**
-*  Benutzer ruft die Artikle einstellen Seite auf
+*  Benutzer ruft die ``"Artikel einstellen"`` Seite auf
 *  Benutzer gibt alle Daten des Artikels an
     * Benutzer klickt auf "speichern"
 *  ODER Benutzer klickt auf "abbrechen"
