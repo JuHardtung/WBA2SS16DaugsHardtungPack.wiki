@@ -1,15 +1,17 @@
 Ressource           | Methode | Semantik                                   | content-type (req) | content-type(res)
 ------------------- | ------- | ------------------------------------------ | ------------------ | -----------------
 **Artikel**         |         |                                            |                    |
-/article            | GET     | Alle Artikel anzeigen (Query: id,category) | text/plain         | application/JSON
+/article            | GET     | Alle Artikel anzeigen (Query: category)    | text/plain         | application/JSON
 /article            | POST    | Neue Artikel einstellen                    | application/JSON   | application/JSON
-/article            | DELETE  | Bestimmten Artikel löschen(Query: id)      | text/plain         | application/JSON
+/article/:id        | GET     | Bestimmten Artikel anzeigen                | text/plain         | application/JSON
+/article/:id        | DELETE  | Bestimmten Artikel löschen                 | text/plain         | application/JSON
 **User**            |         |                                            |                    |
-/user               | GET     | Userdaten ausgeben (Query: id, name)       | text/plain         | application/JSON
+/user               | GET     | Alle User ausgeben   (Query: name)         | text/plain         | application/JSON
+/user/:id           | GET     | User mit id ausgeben                       | text/plain         | application/JSON
 /user               | POST    | Neue User erstellen                        | application/JSON   | application/JSON
-/user               | DELETE  | User löschen (Query: id)                   | application/JSON   | application/JSON
-/user/password      | PATCH   | Password des Users ändern                  | application/JSON   | application/JSON
-/user/mail          | PATCH   | Email des Users ändern                     | application/JSON   | application/JSON
+/user/:id           | DELETE  | User löschen (Query: id)                   | application/JSON   | application/JSON
+/user/:id/password  | PATCH   | Password des Users ändern                  | application/JSON   | application/JSON
+/user/:id/mail      | PATCH   | Email des Users ändern                     | application/JSON   | application/JSON
 **Warenkorb**       |         |                                            |                    |
 /cart/{id}          | GET     | Gib den Warenkorb eines Benutzers aus      | text/plain         | application/JSON
 /cart/{id}          | POST    | Artikel dem Warenkorb hinzufügen           | application/JSON   | application/JSON
