@@ -82,7 +82,9 @@
 **Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie nicht mehr zu finden.   
 **Ende:** Benutzer bleibt auf dieser Seite
 
-### 5: Benutzer löschen
+***
+
+### 6: Benutzer löschen
 
 **Akteur:** Benutzer  
 **Auslöser:**  Benutzer möchte einen Benutzeraccount löschen
@@ -94,6 +96,37 @@
 
 **Nachbedingung:** Der Benutzer ist in der Benutzer Übersicht nicht mehr aufgelistet und kann sich auch nicht mehr einloggen, da der Account nicht mehr existiert.  
 **Ende:** Benutzer bleibt auf dieser Seite
+
+***
+
+### 7: Pushnachricht senden
+
+**Akteur:** Benutzer  
+**Auslöser:**  Benutzer möchte alle aktuellen Nutzer über etwas informieren.
+**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
+**Ablauf:**
+*  Benutzer ruft die Push-Seite auf
+*  Benutzer gibt eine Nachricht in das Textfeld ein.
+    * Benutzer klickt auf "Senden"
+
+**Nachbedingung:** Alle Benutzer sehen einen Alert mit der Nachricht.
+**Ende:** Benutzer bleibt auf dieser Seite
+
+### 8: Accountdaten ändern
+
+**Akteur:** Benutzer  
+**Auslöser:**  Benutzer möchte die Emailadresse oder das Passwor des Accounts ändern.
+**Vorbedingung:** Benutzer besitzt einen Account und ist eingeloggt
+**Ablauf:**
+*  Benutzer ruft in dem Dropdownmenü unter sinem Benutzernamen die Accounteinstellungen auf.
+*  Benutzer gibt eine E-Mail adresse in das Textfeld ein.
+    * Benutzer klickt auf "E-Mail adresse ändern"
+*  ODER Benutzer gibt ein neues Passwort in das Textfeld ein.
+    * Benutzer klickt auf "Passwort ändern"
+
+**Nachbedingung:** Der E-Mail adresse oder das Passwort wurden aktualisiert, und der Benutzer kann sich beim nächsten Besuch damit einloggen.
+**Ende:** Dem Benutzer wird angezeigt, das Seine Aktion erfolgreich war.
+
 
  
 
