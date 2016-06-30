@@ -1,5 +1,5 @@
-Grundsätzlich haben wir zunächst definiert, welche Ressourcen für einen Webshop überhaupt benötigt werden. Dann galt es zu Überlegen , welche der CRUD-Funktionen (reate, read, update and delete) benötigt werden. 
-Als Grundressourcen haben wir: 
+Grundsätzlich wurde zunächst definiert, welche Ressourcen für einen Webshop benötigt werden. Dann galt es zu Überlegen , welche der CRUD-Funktionen (reate, read, update and delete) benötigt werden. 
+Als Grundressourcen wurde identifiziert: 
 * Article
 * User
 * Cart
