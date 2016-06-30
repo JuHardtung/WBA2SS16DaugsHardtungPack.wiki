@@ -53,14 +53,14 @@
 
 ### 4: Artikel zum Shop hinzufügen
 
-**Akteur:** Admin
+**Akteur:** Benutzer (Admin)  
 **Auslöser:**  Ein neuer Artikel ist verfügbar  
-**Vorbedingung:** Admin ist mit dem Adminaccount eingeloggt
+**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt
 **Ablauf:**
 *  Benutzer ruft die ``"Artikel einstellen"`` Seite auf
 *  Benutzer gibt alle Daten des Artikels an
-    * Benutzer klickt auf "speichern"
-*  ODER Benutzer klickt auf "abbrechen"
+    * Benutzer klickt auf ``"speichern"``
+*  ODER Benutzer klickt auf ``"abbrechen"``
 
 **Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie zu finden.   
 **Ende:** Benutzer wird automatisch auf die Startseite geleitet
@@ -71,45 +71,45 @@
 
 ### 5: Artikel aus dem Shop löschen
 
-**Akteur:** Benutzer  
+**Akteur:** Benutzer (Admin) 
 **Auslöser:**  Benutzer möchte einen Artikel nicht mehr zu Verkauf anbieten
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Startseite auf
-*  Benutzer sieht den Artikel den er löschen möchte
-    * Benutzer klickt auf "Artikel löschen"
+*  Benutzer wählt den Artikel den er löschen möchte
+    * Benutzer klickt auf ``"Artikel löschen"``
 
-**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie nicht mehr zu finden.   
+**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie nicht mehr zu finden   
 **Ende:** Benutzer bleibt auf dieser Seite
 
 ***
 
 ### 6: Benutzer löschen
 
-**Akteur:** Benutzer  
+**Akteur:** Benutzer (Admin)  
 **Auslöser:**  Benutzer möchte einen Benutzeraccount löschen
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Benutzerverwaltung auf
 *  Benutzer sieht den Benutzer den er löschen möchte
-    * Benutzer klickt auf das Papierkorbsymbol
+    * Benutzer klickt auf das rote Papierkorbsymbol
 
-**Nachbedingung:** Der Benutzer ist in der Benutzer Übersicht nicht mehr aufgelistet und kann sich auch nicht mehr einloggen, da der Account nicht mehr existiert.  
+**Nachbedingung:** Benutzer ist in der Benutzer Übersicht nicht mehr aufgelistet und kann sich nicht mehr einloggen, da der Account nicht mehr existiert  
 **Ende:** Benutzer bleibt auf dieser Seite
 
 ***
 
 ### 7: Pushnachricht senden
 
-**Akteur:** Benutzer  
-**Auslöser:**  Benutzer möchte alle aktuellen Nutzer über etwas informieren.
+**Akteur:** Benutzer (Admin)  
+**Auslöser:**  Benutzer möchte alle aktuellen Nutzer der Seite (auch nicht eingeloggt)
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Push-Seite auf
-*  Benutzer gibt eine Nachricht in das Textfeld ein.
-    * Benutzer klickt auf "Senden"
+*  Benutzer gibt eine Nachricht in das Textfeld ein
+    * Benutzer klickt auf ``"Senden"``
 
-**Nachbedingung:** Alle Benutzer sehen einen Alert mit der Nachricht.
+**Nachbedingung:** Alle Benutzer sehen einen Alert mit der Nachricht
 **Ende:** Benutzer bleibt auf dieser Seite
 
 ***
@@ -117,17 +117,18 @@
 ### 8: Accountdaten ändern
 
 **Akteur:** Benutzer  
-**Auslöser:**  Benutzer möchte die Emailadresse oder das Passwor des Accounts ändern.
+**Auslöser:**  Benutzer möchte die E-Mail-Adresse oder das Passwort des Accounts ändern
 **Vorbedingung:** Benutzer besitzt einen Account und ist eingeloggt
 **Ablauf:**
-*  Benutzer ruft in dem Dropdownmenü unter sinem Benutzernamen die Accounteinstellungen auf.
-*  Benutzer gibt eine E-Mail adresse in das Textfeld ein.
-    * Benutzer klickt auf "E-Mail adresse ändern"
+*  Benutzer ruft in dem Dropdownmenü unter seinem Benutzernamen die ``"Accounteinstellungen"`` auf
 *  ODER Benutzer gibt ein neues Passwort in das Textfeld ein.
-    * Benutzer klickt auf "Passwort ändern"
+    * Benutzer klickt auf ``"Passwort ändern"``
+*  Benutzer gibt eine E-Mail-Adresse in das Textfeld ein.
+    * Benutzer klickt auf ``"E-Mail-Adresse ändern"``
 
-**Nachbedingung:** Der E-Mail adresse oder das Passwort wurden aktualisiert, und der Benutzer kann sich beim nächsten Besuch damit einloggen.
-**Ende:** Dem Benutzer wird angezeigt, das Seine Aktion erfolgreich war.
+
+**Nachbedingung:** Das Passwort oder die E-Mail-Adresse wurden aktualisiert, und der Benutzer kann sich beim nächsten Besuch damit einloggen
+**Ende:** Dem Benutzer wird angezeigt, dass seine Aktion erfolgreich war
 
 
  
