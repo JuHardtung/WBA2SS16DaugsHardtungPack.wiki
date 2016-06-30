@@ -1,4 +1,4 @@
-Grundsätzlich wurde zunächst definiert, welche Ressourcen für einen Webshop benötigt werden. Dann galt es zu Überlegen , welche der CRUD-Methoden (Create, Read, Update and Delete) benötigt werden. 
+Grundsätzlich wurde zunächst definiert, welche Ressourcen für einen Webshop benötigt werden. Dann galt es zu überlegen, welche der CRUD-Methoden (Create, Read, Update and Delete) benötigt werden. 
 Als Grundressourcen wurde identifiziert: 
 * Article
 * User
