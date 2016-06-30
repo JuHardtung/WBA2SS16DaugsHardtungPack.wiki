@@ -1,4 +1,4 @@
-Für das Projekt wurde die Template-Engine EJS verwendet, welche im Workshop vorgestellt wurde. Um Views zu rendern wurde das ``EJS-Modul`` für express benutzt. Dieses erlaubt das Laden eines View-File ohne das ``File System Modul`` für express zu benötigen.
+Für das Projekt wurde die Template-Engine EJS verwendet, welche im Workshop vorgestellt wurde. Um Views zu rendern wurde das ``EJS-Modul`` für express benutzt. Dieses erlaubt das Laden eines View-File ohne das ``File System`` Modul für express zu benötigen.
 Mit dem EJS-Modul genügt es die ``res.render``-Funktion aufzurufen.
 
 ``res.render('pfad', 'objekt_in_der_view');``
