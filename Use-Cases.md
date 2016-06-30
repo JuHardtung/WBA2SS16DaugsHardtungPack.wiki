@@ -1,7 +1,7 @@
 ### 1: Anlegen eines neuen Accounts
 
 **Akteur:** Benutzer  
-**Auslöser:** Besucht die Website und möchte Artikel kaufen.  
+**Auslöser:** Besucht die Website und möchte Artikel kaufen  
 **Vorbedingung:** Keine  
 **Ablauf:**
 *  Benutzer klickt auf "Anmelden" -> "Registrieren"
@@ -29,7 +29,7 @@
     * klickt auf ``"In den Warenkorb"``
 * Benutzer klickt auf ``"Warenkorb"``  
 
-**Nachbedingung:** Im Warenkorb des Benutzers befindet sich ein bzw. mehrere Artikel, welche er im Warenkorb aufgelistet sieht  
+**Nachbedingung:** Im Warenkorb des Benutzers befindet/n sich ein bzw. mehrere Artikel, welche er im Warenkorb aufgelistet sieht  
 **Ende:** Benutzer kehrt mit ``"Weiter einkaufen"`` zur Artikelseite zurück oder kauft den Artikel mit ``"Bezahlen"``  
 
 
@@ -41,10 +41,10 @@
 **Auslöser:**  Benutzer ist mit seiner Auswahl im Warenkorb unzufrieden  
 **Vorbedingung:** Im Warenkorb befinden sich Artikel  
 **Ablauf:**
-*  Benutzer befinden sich im Warenkorb
+*  Benutzer befindet sich auf der Seite ``Warenkorb``
 *  Benutzer gibt im Textfeld unter ``"Anzahl"`` die gewünschte Anzahl an
-    * Benutzer klickt auf das blaue Aktualisierungssymbol um die Änderung zu bestätigen
-*  ODER Benutzer klickt auf das rote Papierkorbsymbol um den Artikel aus dem Warenkorb zu entfernen
+    * Benutzer klickt auf das blaue Aktualisierungssymbol, um die Änderung zu bestätigen
+*  ODER Benutzer klickt auf das rote Papierkorbsymbol, um den Artikel aus dem Warenkorb zu entfernen
 
 **Nachbedingung:** Im Warenkorb befinden sich die aktualisierten Artikel   
 **Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit ``"Bezahlen"`` 
@@ -71,12 +71,12 @@
 
 ### 5: Artikel aus dem Shop löschen
 
-**Akteur:** Benutzer (Admin) 
+**Akteur:** Benutzer (Admin)  
 **Auslöser:**  Benutzer möchte einen Artikel nicht mehr zum Verkauf anbieten  
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Startseite auf
-*  Benutzer wählt den Artikel den er löschen möchte
+*  Benutzer wählt den Artikel, den er löschen möchte
     * Benutzer klickt auf ``"Artikel löschen"``
 
 **Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie nicht mehr zu finden   
@@ -91,10 +91,10 @@
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Benutzerverwaltung auf
-*  Benutzer sieht den Benutzer den er löschen möchte
+*  Benutzer sieht den Benutzer, den er löschen möchte
     * Benutzer klickt auf das rote Papierkorbsymbol
 
-**Nachbedingung:** Benutzer ist in der Benutzer Übersicht nicht mehr aufgelistet und kann sich nicht mehr einloggen, da der Account nicht mehr existiert  
+**Nachbedingung:** Benutzer ist in der Benutzer-Übersicht nicht mehr aufgelistet und kann sich nicht mehr einloggen, da der Account nicht mehr existiert  
 **Ende:** Benutzer bleibt auf dieser Seite  
 
 ***
@@ -102,7 +102,7 @@
 ### 7: Pushnachricht senden
 
 **Akteur:** Benutzer (Admin)  
-**Auslöser:**  Benutzer möchte alle aktuellen Nutzer der Seite (auch nicht eingeloggt)  
+**Auslöser:**  Benutzer möchte alle aktuellen Nutzer der Seite (auch nicht eingeloggte)  
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Push-Seite auf
@@ -127,12 +127,5 @@
     * Benutzer klickt auf ``"E-Mail-Adresse ändern"``
 
 
-**Nachbedingung:** Das Passwort oder die E-Mail-Adresse wurden aktualisiert, und der Benutzer kann sich beim nächsten Besuch damit einloggen  
+**Nachbedingung:** Das Passwort oder die E-Mail-Adresse wurden aktualisiert und der Benutzer kann sich beim nächsten Besuch damit einloggen  
 **Ende:** Dem Benutzer wird angezeigt, dass seine Aktion erfolgreich war  
-
-
- 
-
-
- 
-
