@@ -7,7 +7,7 @@ Als Grundressourcen wurde identifiziert:
 
 Die Methoden wurden dann den entsprechenden HTTP-Verben zugeordnet (Create = POST, Read = GET, Update = PUT, Delete = DELETE).
 
-Nicht für jede Ressource wurden alle Methoden realisiert. Teilweise haben wir auch dem 'PATCH' dem Verb 'PUT' vorgezogen, wenn nur Teile einer Ressource geupdatet werden mussten, z.B. das Passwort eines Users ändern.
+Nicht für jede Ressource wurden alle Methoden realisiert. Teilweise wurde 'PATCH' dem Verb 'PUT' vorgezogen, wenn nur Teile einer Ressource geupdatet werden mussten. Ein Beispiel dafür ist das Ändern des Passworts eines Users.
 
-Des Weiteren wurden verschiedene Query-Funktionalitäten implementiert. So kann man die Artikel und User nach ID und User sogar nach Namen filtern.
+Des Weiteren wurden verschiedene Query-Funktionalitäten implementiert. So ist es möglich, die Artikel und User nach ID und User zusätzlich nach Namen zu filtern.
 
