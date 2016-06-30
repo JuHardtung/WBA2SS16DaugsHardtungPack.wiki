@@ -10,7 +10,7 @@ Wenn der Admin eine Nachricht veröffentlicht, wird diese zunächst an den Faye-
 ##Subscriber
 
 Jeder Client erzeugt einen Faye-Client, der sein Socket so konfiguriert, dass er auf den Channel "news" reagiert. 
-Sendet der Server nun eine Nachricht auf diesem Channel, wird ein alert getriggert, der bei jedem Client die Nachricht anzeigt.
+Sendet der Server nun eine Nachricht auf diesem Channel, wird ein alert getriggert, der die Nachricht bei jedem Client  anzeigt.
 
 
 ##AJAX
