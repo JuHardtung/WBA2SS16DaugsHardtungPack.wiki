@@ -1,14 +1,8 @@
 # Arbeitsmatrix
-| Mitglied                | Tätigkeit                           | Grad der Beteiligung|
-| ----------------------- |-------------------------------------| --------------:|
-| Fabian Daugs            | Dienstnutzer                        | 33.3%          |
-| Fabian Daugs            | Dienstgeber                         | 33.3%          |
-| Fabian Daugs            | Dokumentation                       | 33.3%          |
-|  |  |  |
-| Julian Hardtung         | Dienstnutzer                        | 33.3%          |
-| Julian Hardtung         | Dienstgeber                         | 33.3%          |
-| Julian Hardtung         | Dokumentation                       | 33.3%          |
-|  |  |  |
-| Tim Pack                | Dienstnutzer                        | 33.3%          |
-| Tim Pack                | Dienstgeber                         | 33.3%          |
-| Tim Pack                | Dokumentation                       | 33.3%          |
+| Teilaufgabe               | Tim Pack | Fabian Daugs | Julian Hardtug |
+|---------------------------|----------|--------------|----------------|
+| Ideenfindung + Konzeption |   30 %   |     30 %     |      40 %      |
+| Recherche                 |   33 %   |     33 %     |      33 %      |
+| Dienstnutzer              |   30 %   |     30 %     |      40 %      |
+| Dienstgeber               |   40 %   |     40 %     |      20 %      |
+| Dokumentation             |   33 %   |     33 %     |      33 %      |
