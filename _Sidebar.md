@@ -8,7 +8,7 @@
   * [Nicht umgesetzt](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Nicht-umgesetzt-(Dienstgeber))
 
 **Dienstnutzer**
-  * [Anwendungslogik](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Anwendungslogik Dienstnutzer)
+  * [Anwendungslogik](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Anwendungslogik-Dienstnutzer)
   * [Präsentationslogik](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Pr%C3%A4sentationslogik)
   * [Asynchrone Elemente](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Asynchrone-Elemente)
   * [Nicht umgesetzt]()
