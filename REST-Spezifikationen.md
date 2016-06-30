@@ -3,7 +3,7 @@ Ressource           | Methode | Semantik                                   | con
 **Artikel**         |         |                                            |                    |
 /article            | GET     | Alle Artikel anzeigen (Query: id,category) | text/plain         | application/JSON
 /article            | POST    | Neue Artikel einstellen                    | application/JSON   | application/JSON
-/article            | DELETE  | Bestimmten Artikel löschen(Query: id)      | text/plain         | text/plain
+/article            | DELETE  | Bestimmten Artikel löschen(Query: id)      | text/plain         | application/JSON
 **User**            |         |                                            |                    |
 /user               | GET     | Userdaten ausgeben (Query: id, name)       | text/plain         | application/JSON
 /user               | POST    | Neue User erstellen                        | application/JSON   | application/JSON
