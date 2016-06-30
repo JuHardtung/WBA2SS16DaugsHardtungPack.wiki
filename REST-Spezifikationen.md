@@ -118,7 +118,7 @@ Returns: 201 OK
 }
 ```
 
-## Passwort Ändern /user/{id}/password
+## Passwort ändern /user/{id}/password
 ```
 POST /user/{id}/password HTTP/1.1   
 Example Post:   
@@ -129,7 +129,7 @@ Returns: 200 OK
 {"code":200, "msg":"Passwort erfolgreich geändert", "type":"ok"}
 ```
 
-## Email Ändern /user/{id}/mail
+## Email ändern /user/{id}/mail
 ```
 POST /user/{id}/mail HTTP/1.1   
 Example Post:   
