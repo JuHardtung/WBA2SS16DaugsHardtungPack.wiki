@@ -12,7 +12,7 @@ So besteht die Möglichkeit, die Existenz eines Benutzernamens zu überprüfen, 
 
 ##Artikel
 
-Ein Artikel wird als einfaches Key-Value-Paar gespeichert, wo bei die Id analog zum User aus einem Zähler Key stammt: `next_article_id`.
+Ein Artikel wird als einfaches Key-Value-Paar gespeichert, wobei die Id analog zum User aus einem Zähler Key stammt: `next_article_id`.
 
 `SET article:1000 {"name":"neuer buggati","description":"Es ist der neue Bugatti","price":"15","storage":"15","id":"1000"}`
 
