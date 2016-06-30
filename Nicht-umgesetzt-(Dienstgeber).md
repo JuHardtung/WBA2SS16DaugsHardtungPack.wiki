@@ -1,10 +1,10 @@
 ## Artikel aktualisieren
 
-Artikel können zwar angelegt, deren Daten aber nicht aktualisiert werde. Wenn man die einmal angelegt hat, und die ausverkauft sind, muss man sie löschen und neu einstellen und kann den Lagerbestand nicht wieder erhöhen.
+Artikel können zwar angelegt, deren Daten aber nicht aktualisiert werden. Wenn Artikel ausverkauft sind, müssten diese gelöscht und neu eingestellt werden, da der Lagerbestand nicht geändert werden kann.
 
 ## Suchfunktion
 
-Eine weitere Idee war die Implementierung einer Suchfunktion. Diese sollte auch dem Benutzer bei der Orientierung auf der Website helfen. Aufgrund von Zeitmangel konnte dieses Feature bis zum ersten Abgabetermin noch nicht umgesetzt werden.
+Eine weitere Idee war die Implementierung einer Suchfunktion. Diese sollte dem Benutzer bei der Orientierung auf der Website helfen. Aufgrund von Zeitmangel konnte dieses Feature bis zum ersten Abgabetermin noch nicht umgesetzt werden.
 
 ## Warenkorb Notifikation Badges
 
