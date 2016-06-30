@@ -103,7 +103,7 @@ Returns: 200 OK
 }
 ```
 
-## User Anmeldung /user/new
+## User Anmeldung /user
 ```
 POST /user/new HTTP/1.1   
 Example Post:   
@@ -118,26 +118,33 @@ Returns: 201 OK
 }
 ```
 
-## Passwort Ändern /user/password
+## Passwort Ändern /user/{id}/password
 ```
-POST /user/password HTTP/1.1   
+POST /user/{id}/password HTTP/1.1   
 Example Post:   
-{"id":"52",   
+{   
 "passwd":"sicherespasswort"
 }   
 Returns: 200 OK
 {"code":200, "msg":"Passwort erfolgreich geändert", "type":"ok"}
 ```
 
-## Email Ändern /user/mail
+## Email Ändern /user/{id}/mail
 ```
-POST /user/mailHTTP/1.1   
+POST /user/{id}/mail HTTP/1.1   
 Example Post:   
-{"id":"52",   
+{  
 "mail":"a@b.de"
 }   
 Returns: 200 OK
 {"code":200, "msg":"Email erfolgreich geändert", "type":"ok"}
+```
+
+## User löschen /user/{id}
+```
+DELETE /user/{id} HTTP/1.1   
+Returns: 200 OK
+{"code":200, "msg":"User erfolgreich geändert", "type":"ok"}
 ```
 
 # Ressource: /cart/{id}
@@ -198,5 +205,18 @@ GET /cart/:id/checkout HTTP/1.1
 Param: -
 Returns: 200 OK
 {"msg":"Checked Out."}
+
+```
+
+
+# Ressource: /category
+
+## Kategirien ausgeben
+
+```
+GET /category HTTP/1.1    
+Param: -
+Returns: 200 OK
+['lebensmittel','autos']
 
 ```
