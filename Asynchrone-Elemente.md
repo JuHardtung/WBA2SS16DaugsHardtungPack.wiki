@@ -1,7 +1,7 @@
 
 ##Asynchronität
 
-wurde mit Faye realisiert. Der Faye Endpunkt ist http://localhost:10000/faye. Publisher und Subscriber verbinden sich mit diesem.
+Asynchronität vom Dienstgeber wurde mit Faye realisiert. Der Faye Endpunkt ist http://localhost:10000/faye. Publisher und Subscriber verbinden sich mit diesem.
 
 ##Publisher
 
