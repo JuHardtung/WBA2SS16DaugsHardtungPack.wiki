@@ -9,4 +9,4 @@ Zum Schluss, wurden die bestehenden Funktionen ausgebaut und verbessert. Unter A
 ##Probleme
 
 * Die NoSQL Datenbankstruktur war uns bisher noch nicht bekannt, weshalb wir unsicher waren, welche Strukturen für welche Daten am sinnvollsten sind. (z.B. User als Hashmap oder als Liste)
-* Auf der R
+* Geplant war die Artikel über `/article/id` erreichbar zu machen. Jedoch wurden auf diesem Pfad die "public files" wie css nicht geladen
