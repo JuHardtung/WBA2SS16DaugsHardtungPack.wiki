@@ -6,4 +6,4 @@ Fügt der Nutzer einen Artikel in den Warenkorb hinzu, wird ein BootstrapDialog 
 
 
 ##Erweiterter Checkout
-Auf dem aktuellem Stand dieses Projektes, wird nachdem der Nutzer im Warenkorb den Bestellvorgang eingeleitet hat, die Anzahl im Storage verringert. Hier wäre es möglich, weitere Daten des Nutzers abzufragen (Versandadresse etc.) oder lediglich eine Bestätigungsnachricht in Form einer "Rechnung" anzuzeigen.
+Auf dem aktuellen Stand dieses Projekts wird, nachdem der Nutzer im Warenkorb den Bestellvorgang eingeleitet hat, die Anzahl im Storage verringert. Hier wäre es möglich, weitere Daten des Nutzers abzufragen (Versandadresse etc.) oder lediglich eine Bestätigungsnachricht in Form einer "Rechnung" anzuzeigen.
