@@ -8,3 +8,6 @@ Die 'router.js' im Dienstnutzer hat die selbe Aufgabe wie der des Dienstgebers. 
 
 ####3. Controller
 Die Controller des Dienstnutzers greifen auf die Routen des Dienstgebers zu. Hierbei wird das Modul request-promise benutzt. Dies ermöglicht es, bei den asynchronen Anfragen entsprechend auf die Antworten zu reagieren. In unserem Fall schicken die Controller das Empfangene JSON weiter und setzen den Statuscode. 
+
+####Login
+Die verarbeitung der Logindaten findet auf dem Dienstnutzer statt. Dieser fragt beim Dienstgeber mit dem Loginnamen die Daten über den User ab und vergleicht die Passwörter. Stimmen diese überein, wird die Session gesetzt. 
