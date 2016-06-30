@@ -12,4 +12,4 @@ Aufgrund der Komplexität eines Bezahlvorgangs wurde auf die Implementierung ver
 
 ## Sicherheit
 
-Das ganze Loginsystem ist eher zweckmäßig als sicher. Passwörter werden nicht verschlüsselt und auf dem Dienstgeber gibt es keinerlei Authentifizierungsmechanismen. Jeder Der die IP-Adresse kennt, kann alle Daten abrufen. Das ist eigentlich nicht korrekt, schien uns aber im Angesicht des Projektrahmens als aureichend.
+Das ganze Loginsystem ist eher zweckmäßig als sicher. Passwörter werden nicht verschlüsselt und auf dem Dienstgeber gibt es keinerlei Authentifizierungsmechanismen. Jeder der die IP-Adresse kennt, kann alle Daten abrufen. Das ist eigentlich nicht korrekt, schien uns aber im Angesicht des Projektrahmens als ausreichend.
