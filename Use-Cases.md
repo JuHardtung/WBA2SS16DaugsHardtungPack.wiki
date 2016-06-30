@@ -55,15 +55,15 @@
 
 **Akteur:** Benutzer (Admin)  
 **Auslöser:**  Ein neuer Artikel ist verfügbar  
-**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt
+**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die ``"Artikel einstellen"`` Seite auf
 *  Benutzer gibt alle Daten des Artikels an
     * Benutzer klickt auf ``"speichern"``
 *  ODER Benutzer klickt auf ``"abbrechen"``
 
-**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie zu finden.   
-**Ende:** Benutzer wird automatisch auf die Startseite geleitet
+**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie zu finden   
+**Ende:** Benutzer wird automatisch auf die Startseite geleitet  
 
 
 ***
@@ -72,7 +72,7 @@
 ### 5: Artikel aus dem Shop löschen
 
 **Akteur:** Benutzer (Admin) 
-**Auslöser:**  Benutzer möchte einen Artikel nicht mehr zu Verkauf anbieten
+**Auslöser:**  Benutzer möchte einen Artikel nicht mehr zum Verkauf anbieten  
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Startseite auf
@@ -80,14 +80,14 @@
     * Benutzer klickt auf ``"Artikel löschen"``
 
 **Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikelübersicht, als auch unter seiner Kategorie nicht mehr zu finden   
-**Ende:** Benutzer bleibt auf dieser Seite
+**Ende:** Benutzer bleibt auf dieser Seite  
 
 ***
 
 ### 6: Benutzer löschen
 
 **Akteur:** Benutzer (Admin)  
-**Auslöser:**  Benutzer möchte einen Benutzeraccount löschen
+**Auslöser:**  Benutzer möchte einen Benutzeraccount löschen  
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Benutzerverwaltung auf
@@ -95,30 +95,30 @@
     * Benutzer klickt auf das rote Papierkorbsymbol
 
 **Nachbedingung:** Benutzer ist in der Benutzer Übersicht nicht mehr aufgelistet und kann sich nicht mehr einloggen, da der Account nicht mehr existiert  
-**Ende:** Benutzer bleibt auf dieser Seite
+**Ende:** Benutzer bleibt auf dieser Seite  
 
 ***
 
 ### 7: Pushnachricht senden
 
 **Akteur:** Benutzer (Admin)  
-**Auslöser:**  Benutzer möchte alle aktuellen Nutzer der Seite (auch nicht eingeloggt)
+**Auslöser:**  Benutzer möchte alle aktuellen Nutzer der Seite (auch nicht eingeloggt)  
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Push-Seite auf
 *  Benutzer gibt eine Nachricht in das Textfeld ein
     * Benutzer klickt auf ``"Senden"``
 
-**Nachbedingung:** Alle Benutzer sehen einen Alert mit der Nachricht
-**Ende:** Benutzer bleibt auf dieser Seite
+**Nachbedingung:** Alle Benutzer sehen einen Alert mit der Nachricht  
+**Ende:** Benutzer bleibt auf dieser Seite  
 
 ***
 
 ### 8: Accountdaten ändern
 
 **Akteur:** Benutzer  
-**Auslöser:**  Benutzer möchte die E-Mail-Adresse oder das Passwort des Accounts ändern
-**Vorbedingung:** Benutzer besitzt einen Account und ist eingeloggt
+**Auslöser:**  Benutzer möchte die E-Mail-Adresse oder das Passwort des Accounts ändern  
+**Vorbedingung:** Benutzer besitzt einen Account und ist eingeloggt  
 **Ablauf:**
 *  Benutzer ruft in dem Dropdownmenü unter seinem Benutzernamen die ``"Accounteinstellungen"`` auf
 *  ODER Benutzer gibt ein neues Passwort in das Textfeld ein.
@@ -127,8 +127,8 @@
     * Benutzer klickt auf ``"E-Mail-Adresse ändern"``
 
 
-**Nachbedingung:** Das Passwort oder die E-Mail-Adresse wurden aktualisiert, und der Benutzer kann sich beim nächsten Besuch damit einloggen
-**Ende:** Dem Benutzer wird angezeigt, dass seine Aktion erfolgreich war
+**Nachbedingung:** Das Passwort oder die E-Mail-Adresse wurden aktualisiert, und der Benutzer kann sich beim nächsten Besuch damit einloggen  
+**Ende:** Dem Benutzer wird angezeigt, dass seine Aktion erfolgreich war  
 
 
  
