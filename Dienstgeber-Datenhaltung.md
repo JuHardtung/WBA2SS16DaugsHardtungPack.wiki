@@ -33,6 +33,6 @@ Der Warenkorb wird nach einer Stunde ohne hinzufügen eines Artikels oder Kaufen
 ##Kategorien
 Kategorien können nur zu Darstellungs zwecken gelesen werden. Die Erstellung oder das Löschen geschieht in Abhängigkit von den Artikeln.
 
-Um eine Übersicht aller Kategorien gewährleisten zu können sind die Namen derer in einem Set gespeichert. So kann die Kategorie bei jedem erstellen eines Produktes erneut in das Set geschrieben werden, ohne Duplikate zu riskieren, so spart man sich die vorherige Existenz zu überprüfen.
+Um eine Übersicht aller Kategorien gewährleisten zu können sind die Namen derer in einem Set gespeichert. So kann die Kategorie bei jedem erstellen eines Produktes erneut in das Set geschrieben werden, ohne Duplikate zu riskieren, da eine Reihenfolge nicht wichtig ist, spart man sich so die vorherige Existenz zu überprüfen.
 
 `SADD categorys lebensmittel`
