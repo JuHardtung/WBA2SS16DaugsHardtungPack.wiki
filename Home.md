@@ -1,7 +1,7 @@
 # Gruppe WBA
 **W**eltraum **B**etrachter **A**gentur  
 
-Wir blicken über den Horizont! :alien: 
+Wir blicken über den Horizont! :alien: :full_moon:
 
 
 Gruppenmitglieder:
