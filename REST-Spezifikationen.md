@@ -30,12 +30,15 @@ Returns:
    "name":"Bugatti",
    "description":"Es ist der 'neue Bugatti'",
    "price":999999,
-   "storage":1},
+   "storage":1,
+   "category":"Auto"
+},
 {"id":1,     
    "name":"VW",
    "description":"Das Auto",
    "price":1,
    "storage":1000},
+   "category": "Auto",
 ...]
 ```
 
@@ -48,7 +51,8 @@ Example Post:
 "name":"Ball",   
 "description":"Er ist rund und toll.!",   
 "price":1,   
-"storage":169
+"storage":169,
+"category": "Spielzeug"
 }   
 Returns: 200 OK
 ```
@@ -75,7 +79,8 @@ Returns: 200 OK
    "name":"Bugatti",
    "description":"Es ist der 'neue Bugatti'",
    "price":999999,
-   "storage":1
+   "storage":1,
+   "category": "Auto"
 }
 ```
 
@@ -158,6 +163,7 @@ Returns: 200 OK
    "description":"Das Auto",
    "price":1,
    "storage":1000},
+   "category": "Auto"
 ...]
 ```
 
