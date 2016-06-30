@@ -27,7 +27,7 @@ Auch der Warenkorb ist als Hash angelegt. Seine Id entspricht der des Users, zu 
 
 Wenn der Warenkorb ausgegeben werden soll, wird die Id des Artikels durch die Artikelinformationen ersetzt und die Information über Anzahl hinzugefügt.
 
-Der Warenkorb wird nach einer Stunde ohne hinzufügen eines Artikels oder Kaufens automatisch gelöscht. Da er theoretisch Artikel enthalten könnte, die garnicht mehr existieren. Diese werden zwar nicht mit ausgegeben, sind aber weiterhin im Hash enthalten, da es uns aus Zeitgründen noch nicht möglich war, gelöschten Artikel aus allen Warenkörben zu löschen. Um diesen eigentlich falschen Zustand nicht persistent zu halten, hat der Warekorb eine Expiretime.
+Der Warenkorb wird nach einer Stunde ohne Hinzufügen eines Artikels oder Kaufens automatisch gelöscht. Da er theoretisch Artikel enthalten könnte, die gar nicht mehr existieren. Diese werden zwar nicht mit ausgegeben, sind aber weiterhin im Hash enthalten, da es uns aus Zeitgründen noch nicht möglich war, gelöschte Artikel aus allen Warenkörben zu löschen. Um diesen eigentlich falschen Zustand nicht persistent zu halten, hat der Warekorb eine Expiretime.
 
 
 ##Kategorien
