@@ -112,6 +112,8 @@
 **Nachbedingung:** Alle Benutzer sehen einen Alert mit der Nachricht.
 **Ende:** Benutzer bleibt auf dieser Seite
 
+***
+
 ### 8: Accountdaten ändern
 
 **Akteur:** Benutzer  
