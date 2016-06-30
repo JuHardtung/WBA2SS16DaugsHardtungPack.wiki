@@ -5,7 +5,7 @@ Asynchronität vom Dienstgeber wurde mit Faye realisiert. Der Faye Endpunkt ist 
 
 ##Publisher
 
-Wenn der Admin eine Nachricht published wird diese zunächst and den Faye-Server geschickt.
+Wenn der Admin eine Nachricht veröffentlicht, wird diese zunächst an den Faye-Server geschickt.
 
 ##Subscriber
 
@@ -14,4 +14,8 @@ Sendet der Server nun eine Nachricht auf diesem Channel, wird ein alert getrigge
 
 
 ##AJAX
-Viele Requests vom Client zu Dienstnutzer sind asynchron mittels AJAX realisiert. Das hat den Vorteil, das dynamisch ohne Pagereload auf den Response reagieren können. So kann z.B. bei der Anmeldung bei falschen Daten ein Alert angezeigt werden, ohne direkt eine Fehlerseite laden zu müssen. So kann der Nutzer direkt den nächsten anmeldeversuch starten.
+Viele Requests vom Client zu Dienstnutzer sind asynchron mittels AJAX realisiert. Das hat den Vorteil, das dynamisch ohne Pagereload auf den Response reagieren können. So kann z.B. bei der Anmeldung bei falschen Daten ein Alert angezeigt werden, ohne direkt eine Fehlerseite laden zu müssen. So kann der Nutzer direkt den nächsten Anmeldeversuch starten.
+
+##Mögliche Verwendung
+
+Im Bezug auf unseren Anwendungsfall ist eine solche Funktion nützlich um Nutzer, welche sich grade auf der Seite befinden, über neue Angebote oder Preisänderungen zu informieren. Weitere Information darüber befinden sich in der Kategorie [Nicht umgesetzt](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Anwendungslogik)
