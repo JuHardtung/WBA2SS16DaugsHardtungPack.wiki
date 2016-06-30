@@ -18,7 +18,7 @@ Ein Artikel wird als einfaches Key-Value-Paar gespeichert, wobei die Id analog z
 
 Die Id in dem JSON Dokument wird nicht beim Post übergeben und stammt auch aus dem Zähler, um Konflikten vorzubeugen. Sie wird aber trotzdem schon mit gespeichert, da sie bei der späteren Verarbeitung benötigt wird.
 
-Alle IDs der Artikel werden außerdem zur Liste `articles` hinzugefügt. Zwar wäre es auch möglich, alle Datensätze nach Keys zu durchsuchen, die dem Muster `article*` entsprechen, aber gerade im Bezug auf die Implementierung der Produktkategorien macht die von uns implementierte Struktur Sinn. Diese sind ebenfalls als Liste realisiert, d.h. beim Anlegen eines Artikels wird dessen Id, sowohl in der Liste `articles`, als auch in der Liste maximal einer Kategorie gespeichert.
+Alle IDs der Artikel werden außerdem zur Liste `articles` hinzugefügt. Zwar wäre es auch möglich, alle Datensätze nach Keys zu durchsuchen, die dem Muster `article*` entsprechen, aber gerade im Bezug auf die Implementierung der Produktkategorien macht die von uns implementierte Struktur Sinn. Die Produktkategorien sind ebenfalls als Liste realisiert, d.h. beim Anlegen eines Artikels wird dessen Id, sowohl in der Liste `articles`, als auch in der Liste maximal einer Kategorie gespeichert.
 
 ##Warenkorb
 Auch der Warenkorb ist als Hash angelegt. Seine Id entspricht der des Users, zu dem er gehört. Die Artikel werden gespeichert, indem die Id des Artikels als Key fungiert, und die Stückzahl als Wert:
