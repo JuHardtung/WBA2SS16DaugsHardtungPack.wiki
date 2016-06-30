@@ -211,7 +211,7 @@ Returns: 200 OK
 
 # Ressource: /category
 
-## Kategirien ausgeben
+## Kategorien ausgeben
 
 ```
 GET /category HTTP/1.1    
