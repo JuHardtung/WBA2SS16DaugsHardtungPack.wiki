@@ -47,7 +47,25 @@
 *  ODER Benutzer klickt auf das rote Papierkorbsymbol um den Artikel aus dem Warenkorb zu entfernen
 
 **Nachbedingung:** Im Warenkorb befinden sich die aktualisierten Artikel   
-**Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit "Bezahlen"  
+**Ende:** Benutzer kehrt mit "Weiter einkaufen" zur Artikelseite zurück oder kauft den Artikel mit "Bezahlen" 
+
+***
+
+### 3: Artikel zum Shop hinzufügen
+
+**Akteur:** Benutzer  
+**Auslöser:**  Benutzer möchte einen Artikel verkaufen  
+**Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
+**Ablauf:**
+*  Benutzer ruft die Artikle einstellen Seite auf
+*  Benutzer gibt alle Daten des Artikels an
+    * Benutzer klickt auf speichern
+*  ODER Benutzer klickt auf abbrechen
+
+**Nachbedingung:** Der eingestelle Artikel ist sowohl in der Artikel übersicht, als auch unter seiner Kategorie zufinden.   
+**Ende:** Benutzer wird automatisch auf die Startseite geleitet
+
+ 
 
 
  
