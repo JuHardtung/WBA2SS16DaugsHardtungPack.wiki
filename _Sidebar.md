@@ -14,6 +14,7 @@
   * [Nicht umgesetzt](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Nicht-Umgesetzt-(Dienstnutzer))
 
 **Dokumentation des Prozesses**
+  * [Use Cases](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Use-Cases) 
   * [Vorgehensweise und Probleme]()
-  * [Fazit]()
+  * [Fazit](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Fazit)
   * [Arbeitsmatrix](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Arbeitsmatrix)
