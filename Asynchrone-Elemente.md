@@ -18,4 +18,4 @@ Viele Requests vom Client zu Dienstnutzer sind asynchron mittels AJAX realisiert
 
 ##Mögliche Verwendung
 
-Im Bezug auf unseren Anwendungsfall ist eine solche Funktion nützlich, um Nutzer welche sich gerade auf der Seite befinden, über neue Angebote oder Preisänderungen zu informieren. Weitere Informationen darüber befinden sich in der Kategorie [Nicht umgesetzt](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Anwendungslogik)
+Im Bezug auf unseren Anwendungsfall ist eine solche Funktion nützlich, um Nutzer, welche sich gerade auf der Seite befinden, über neue Angebote oder Preisänderungen zu informieren. Weitere Informationen darüber befinden sich in der Kategorie [Nicht umgesetzt](https://github.com/JuHardtung/WBA2SS16DaugsHardtungPack/wiki/Anwendungslogik)
