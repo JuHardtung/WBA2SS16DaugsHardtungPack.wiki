@@ -102,7 +102,7 @@
 ### 7: Pushnachricht senden
 
 **Akteur:** Benutzer (Admin)  
-**Auslöser:**  Benutzer möchte alle aktuellen Nutzer der Seite (auch nicht eingeloggte)  
+**Auslöser:**  Benutzer möchte allen aktuellen Nutzern der Seite (auch nicht eingeloggte) eine Nachricht senden  
 **Vorbedingung:** Benutzer ist mit dem Administratoraccount eingeloggt  
 **Ablauf:**
 *  Benutzer ruft die Push-Seite auf
@@ -123,7 +123,7 @@
 *  Benutzer ruft in dem Dropdownmenü unter seinem Benutzernamen die ``"Accounteinstellungen"`` auf
 *  ODER Benutzer gibt ein neues Passwort in das Textfeld ein.
     * Benutzer klickt auf ``"Passwort ändern"``
-*  Benutzer gibt eine E-Mail-Adresse in das Textfeld ein.
+*  Benutzer gibt eine E-Mail-Adresse in das Textfeld ein
     * Benutzer klickt auf ``"E-Mail-Adresse ändern"``
 
 
