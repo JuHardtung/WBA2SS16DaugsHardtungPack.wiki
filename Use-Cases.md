@@ -25,7 +25,7 @@
 **Ablauf:**
 *  Benutzer ist auf der Artikelseite  
 *  Benutzer klickt auf ``"In den Warenkorb"`` für den gewünschten Artikel
-* ODER Benutzer klickt auf jeweiligen Artikelnamen um zur Detailseite zu gelangen
+* ODER Benutzer klickt auf jeweiligen Artikelnamen, um zur Detailseite zu gelangen
     * klickt auf ``"In den Warenkorb"``
 * Benutzer klickt auf ``"Warenkorb"``  
 
